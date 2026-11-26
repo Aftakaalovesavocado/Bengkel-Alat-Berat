@@ -1,0 +1,11 @@
+{
+	"name": "BengkelAlatBerat.Runtime",
+	"rootNamespace": "BengkelAlatBerat",
+	"references": [
+		"BengkelAlatBerat.Tasks",
+		"Unity.InputSystem",
+		"UnityEngine.UI"
+	],
+	"autoReferenced": true,
+	"noEngineReferences": false
+}

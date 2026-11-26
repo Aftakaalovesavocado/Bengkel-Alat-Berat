@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6be727f296ce4d244b540aba1edede42, type: 3}
+  m_Name: TaskDef_FuelPreFilter
+  m_EditorClassIdentifier: BengkelAlatBerat.Tasks::BengkelAlatBerat.Tasks.TaskDefinition
+  TaskId: TaskDef_FuelPreFilter
+  Title: Ganti Fuel Pre-Filter (Water Separator)
+  Goal: Buang air/sedimen dari water separator lalu ganti elemen filter.
+  SafetyNote: Mesin MATI. Unit di permukaan datar. Kenakan sarung tangan & kacamata.
+  Steps:
+  - StepId: PF-01
+    Action: 1
+    TargetName: EngineSwitch
+    Description: 'Safety gate: mesin mati sebelum tangan masuk area servis.'
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: PF-02
+    Action: 4
+    TargetName: Upper_SideCover
+    Description: Side cover kanan membuka akses bank filter (pre-filter ada di baliknya).
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: PF-03
+    Action: 6
+    TargetName: DrainPanPoint_PreFilter
+    Description: Wadah penampung di bawah mangkuk sedimen.
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: PF-04
+    Action: 7
+    TargetName: PreFilter_WIFS
+    Description: Sensor water-in-fuel dilepas dulu biar nggak kena solar.
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: PF-05
+    Action: 9
+    TargetName: PreFilter_DrainValve
+    Description: Buang air & sedimen dari mangkuk sampai solar bersih keluar.
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: PF-06
+    Action: 13
+    TargetName: Upper_PreFilter
+    Description: Putar berlawanan arah jarum jam.
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: PF-07
+    Action: 14
+    TargetName: PreFilter_Seat
+    Description: Dudukan harus bersih sebelum filter baru dipasang.
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: PF-08
+    Action: 15
+    TargetName: NewFilter_PreFilter
+    Description: "Oles tipis solar/oli bersih ke seal/O-ring \u2014 jangan sampai
+      kotor masuk."
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: PF-09
+    Action: 16
+    TargetName: Upper_PreFilter
+    Description: "Tangan saja: seal menyentuh dudukan + \xB13/4 putaran. Over-tighten
+      merusak seal!"
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: PF-10
+    Action: 8
+    TargetName: PreFilter_WIFS
+    Description: Sambung lagi konektor sensor.
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: PF-11
+    Action: 17
+    TargetName: PrimerPump
+    Description: "Krusial! Pompa sampai keras \u2014 udara harus keluar sebelum mesin
+      hidup normal."
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0

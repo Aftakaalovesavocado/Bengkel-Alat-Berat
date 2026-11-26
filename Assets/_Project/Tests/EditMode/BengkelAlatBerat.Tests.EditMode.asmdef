@@ -1,0 +1,12 @@
+{
+	"name": "BengkelAlatBerat.Tests.EditMode",
+	"rootNamespace": "BengkelAlatBerat.Tests",
+	"references": [
+		"BengkelAlatBerat.Tasks",
+		"BengkelAlatBerat.Runtime"
+	],
+	"includePlatforms": ["Editor"],
+	"autoReferenced": false,
+	"precompiledReferences": ["nunit.framework.dll"],
+	"defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

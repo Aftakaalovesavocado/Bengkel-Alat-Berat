@@ -1,0 +1,7 @@
+{
+	"name": "BengkelAlatBerat.Tasks",
+	"rootNamespace": "BengkelAlatBerat.Tasks",
+	"references": [],
+	"autoReferenced": true,
+	"noEngineReferences": false
+}

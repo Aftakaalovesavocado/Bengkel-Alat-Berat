@@ -1,0 +1,43 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# IDE
+.vs/
+.idea/
+# csproj/sln hasil generate Unity di root (dibuat ulang tiap kali asmdef berubah).
+# PENTING: jangan ikut mengabaikan csproj tulisan tangan di Tools/ — itu merusak
+# instruksi `dotnet run` di README bagi orang yang baru clone repo.
+*.csproj
+!Tools/core-selftest/CoreSelftest.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.suo
+*.tmp*
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Unity crash reports
+sysinfo.txt
+crashlytics-build.properties
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# .NET build artifacts
+bin/
+obj/

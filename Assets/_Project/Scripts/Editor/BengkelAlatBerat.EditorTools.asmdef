@@ -1,0 +1,13 @@
+{
+	"name": "BengkelAlatBerat.EditorTools",
+	"rootNamespace": "BengkelAlatBerat.EditorTools",
+	"references": [
+		"BengkelAlatBerat.Tasks",
+		"BengkelAlatBerat.Runtime",
+		"Unity.RenderPipelines.Universal.Runtime",
+		"Unity.RenderPipelines.Core.Runtime"
+	],
+	"includePlatforms": ["Editor"],
+	"autoReferenced": true,
+	"noEngineReferences": false
+}

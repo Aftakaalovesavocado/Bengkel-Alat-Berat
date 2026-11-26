@@ -1,0 +1,14 @@
+{
+	"name": "BengkelAlatBerat.Tests.PlayMode",
+	"rootNamespace": "BengkelAlatBerat.Tests",
+	"references": [
+		"BengkelAlatBerat.Tasks",
+		"BengkelAlatBerat.Runtime",
+		"UnityEngine.TestRunner",
+		"UnityEditor.TestRunner"
+	],
+	"includePlatforms": [],
+	"autoReferenced": false,
+	"precompiledReferences": ["nunit.framework.dll"],
+	"defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

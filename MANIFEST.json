@@ -1,0 +1,693 @@
+{
+ "package": "BengkelAlatBerat",
+ "file_count": 137,
+ "total_bytes": 3286116,
+ "files": [
+  {
+   "path": ".gitattributes",
+   "bytes": 908,
+   "sha256": "f12854a3eacf54315adc64dbec165cf85b2db0f7599eec98d256a1c5f13f88e5"
+  },
+  {
+   "path": ".gitignore",
+   "bytes": 638,
+   "sha256": "fada267ed3289e7a41c5e080660a2d242453e68b8ebaf506cd117704e49ce491"
+  },
+  {
+   "path": ".vsconfig",
+   "bytes": 96,
+   "sha256": "f24445f4481f74f7653a375e2f618e50d608b14fdacee794fcab51b8d447351c"
+  },
+  {
+   "path": "Assets/DefaultVolumeProfile.asset",
+   "bytes": 497,
+   "sha256": "70e9ed4656132bf185009cb47db521fdeece0b1f4d464a73cb9d0bd04fe3bda5"
+  },
+  {
+   "path": "Assets/DefaultVolumeProfile.asset.meta",
+   "bytes": 189,
+   "sha256": "63d79c321b0eb0bb793f5ce26e9a1a2c71f219b13200fc1d1aa73642e91678a2"
+  },
+  {
+   "path": "Assets/Settings.meta",
+   "bytes": 172,
+   "sha256": "b1728d4a95e5cba2d8c7efb047222d54300ff086530a9974ee18dec6d5d61e7a"
+  },
+  {
+   "path": "Assets/Settings/PC_RPAsset.asset",
+   "bytes": 4595,
+   "sha256": "667df387bfa424f847ff1206d3c47bb93b8e0d8cf6c3de04ffb8444ba4dcc19c"
+  },
+  {
+   "path": "Assets/Settings/PC_RPAsset.asset.meta",
+   "bytes": 189,
+   "sha256": "e720f963714523c25f4408f7d3e6339469beebc29b13a46b4e19ba0f0334b97e"
+  },
+  {
+   "path": "Assets/Settings/PC_Renderer.asset",
+   "bytes": 1860,
+   "sha256": "b84009cbcd8a73bfdd8f381bbb21de5e0dc70c4a2eabc2bf7e5f6436e23f7bca"
+  },
+  {
+   "path": "Assets/Settings/PC_Renderer.asset.meta",
+   "bytes": 189,
+   "sha256": "492db083417b5555b9480529f0b7cdd18869c6eca11b9b709e2dbd051b9f1a44"
+  },
+  {
+   "path": "Assets/UniversalRenderPipelineGlobalSettings.asset",
+   "bytes": 25441,
+   "sha256": "48907197995976a73882ab899669da116e84662919ed2fc0c2cd155c7c53e03f"
+  },
+  {
+   "path": "Assets/UniversalRenderPipelineGlobalSettings.asset.meta",
+   "bytes": 189,
+   "sha256": "b52235ff0897780bbceccebb1356efc48c35358a8a349f5e479d92bb5fa8d8a8"
+  },
+  {
+   "path": "Assets/_Project.meta",
+   "bytes": 172,
+   "sha256": "ad6dfb9b8f3a3712d53271e0428b11aeaca1ce1455ef2dc3f97a73ffd3c7ffc3"
+  },
+  {
+   "path": "Assets/_Project/Art.meta",
+   "bytes": 172,
+   "sha256": "a2bbe14de510a74786177bafea72e8b20236705be53f0fed1bc649e3f3b12859"
+  },
+  {
+   "path": "Assets/_Project/Art/Decals.meta",
+   "bytes": 172,
+   "sha256": "4e27ff3a3f8c0e3472f79ff1adc3d3619c0f61400149d0e88a02ed9fffae551e"
+  },
+  {
+   "path": "Assets/_Project/Art/Decals/decal_komatsu.png",
+   "bytes": 12337,
+   "sha256": "22b6c6f5a0d0606b9538c2f039387513c0e65d74b209b0a89326edd254d7bec0"
+  },
+  {
+   "path": "Assets/_Project/Art/Decals/decal_komatsu.png.meta",
+   "bytes": 2652,
+   "sha256": "e68015fb3fe06c9db042e4c9207e89d2980f6810399eb4af5016a9d861de88fe"
+  },
+  {
+   "path": "Assets/_Project/Art/Decals/decal_pc200.png",
+   "bytes": 14218,
+   "sha256": "134571588c988d37bba11129918d5f726d54fe1836c5230d240d00756b895c11"
+  },
+  {
+   "path": "Assets/_Project/Art/Decals/decal_pc200.png.meta",
+   "bytes": 2652,
+   "sha256": "341b368a9a9b1f1851fc6ee11ca33e699a1a640aeb271d1ee6cc571b2ee45b81"
+  },
+  {
+   "path": "Assets/_Project/Data.meta",
+   "bytes": 172,
+   "sha256": "843567eff5405b1ddd4b6bd2685297cf55f2a4ee33b0133dbbdc57a37930ab9e"
+  },
+  {
+   "path": "Assets/_Project/Data/Tasks.meta",
+   "bytes": 172,
+   "sha256": "ae5caac2facd4a0c6da1c68020f1d835f494ee4877b11b1e2bcfee17be5007be"
+  },
+  {
+   "path": "Assets/_Project/Data/Tasks/TaskDef_FuelPreFilter.asset",
+   "bytes": 3096,
+   "sha256": "4ab2650e6ce9a84b711caf280624731e7f413f89fd33a2f72f21dd320ba8257b"
+  },
+  {
+   "path": "Assets/_Project/Data/Tasks/TaskDef_FuelPreFilter.asset.meta",
+   "bytes": 189,
+   "sha256": "26bfc9ab0a17716b57617eaaedeaba806a6c88f87c65fa264b9aadcd4481bbe7"
+  },
+  {
+   "path": "Assets/_Project/Data/Tasks/TaskDef_MainFuelFilter.asset",
+   "bytes": 2695,
+   "sha256": "fb0f10bf72e608a500cd7b1abc6a6f8613aea30fd813cfd05ac2fdcc010fe84d"
+  },
+  {
+   "path": "Assets/_Project/Data/Tasks/TaskDef_MainFuelFilter.asset.meta",
+   "bytes": 189,
+   "sha256": "a22479b2f0aff5cfdbe6e9732abf4a3750a4e3ba4bdfe7d0d8dfea219a0e98dd"
+  },
+  {
+   "path": "Assets/_Project/Data/Tasks/TaskDef_OilFilter.asset",
+   "bytes": 3814,
+   "sha256": "b335d2b88265dffb053c06f9eff15cb6512e6704f08cd856f8dda5dfaa35b1cc"
+  },
+  {
+   "path": "Assets/_Project/Data/Tasks/TaskDef_OilFilter.asset.meta",
+   "bytes": 189,
+   "sha256": "2f9af121c73ae283405806feb45df6eb14e3d3073b70c1236f42b639238b96c5"
+  },
+  {
+   "path": "Assets/_Project/Scenes.meta",
+   "bytes": 172,
+   "sha256": "c7fb0009e14bfe3a5f569b27ebb73115bbb16563a24127796a982c3cc2116643"
+  },
+  {
+   "path": "Assets/_Project/Scenes/Workshop.unity",
+   "bytes": 2685941,
+   "sha256": "16cf2c971c6f6fb62ca8898bb36f2b082cf2f762bb901df12e6ec72f7a7df18a"
+  },
+  {
+   "path": "Assets/_Project/Scenes/Workshop.unity.meta",
+   "bytes": 155,
+   "sha256": "bf2cb43e22847709709a565332012c85390b65242f4290e1027bbd360aa03efc"
+  },
+  {
+   "path": "Assets/_Project/Scripts.meta",
+   "bytes": 172,
+   "sha256": "60d49171af839b22440998142eaf5946a28d67d99bfd8ff3c24fc362ff4f302f"
+  },
+  {
+   "path": "Assets/_Project/Scripts/BengkelAlatBerat.Runtime.asmdef",
+   "bytes": 224,
+   "sha256": "65e0ef08f1e993f40990a1e342144114e96bfd964d520d8198ae497a4c8afe6c"
+  },
+  {
+   "path": "Assets/_Project/Scripts/BengkelAlatBerat.Runtime.asmdef.meta",
+   "bytes": 166,
+   "sha256": "0bc6e3ca2498d3a354cd863f06c8fd636e10531c1f3d438083e6546843740a32"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Content.meta",
+   "bytes": 172,
+   "sha256": "19722ffd84372272c5ff160d3a66474f29d195af11dfb994acc761cd4c75c5f3"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Content/ProcedureCatalog.cs",
+   "bytes": 5736,
+   "sha256": "fb4a7931aa585a65079769c2057336bcd988ff467c9806e89021acfd6c5abf3e"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Content/ProcedureCatalog.cs.meta",
+   "bytes": 59,
+   "sha256": "9c7e236d42a7ab0737287fe480ee9cb0207c86c46aed5e08c7fba64707d5e319"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Content/SceneContract.cs",
+   "bytes": 1674,
+   "sha256": "f0007aef5581a876365f6b2ca27c414538d917f268446a0d781f5ea562d1e65e"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Content/SceneContract.cs.meta",
+   "bytes": 59,
+   "sha256": "f6ab1912a65a81f81309f24c8fb3a215b5dc971b46b61c1cb9dcd2ca3e32e052"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Editor.meta",
+   "bytes": 172,
+   "sha256": "e7d1a72c6a959393b6308fa2873054bfe7cc0bbc8b48bf48815c862adc771390"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Editor/BengkelAlatBerat.EditorTools.asmdef",
+   "bytes": 345,
+   "sha256": "649639cd4de6db7bd9ac0e0cb0aa085d129692259d260c57a992aff0e60c45d5"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Editor/BengkelAlatBerat.EditorTools.asmdef.meta",
+   "bytes": 166,
+   "sha256": "3b692b41aa89e23b1842c246aa781275c912886a18a3d756956d9fca7ef5388e"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Editor/BlockoutSceneGenerator.cs",
+   "bytes": 90644,
+   "sha256": "9eaff86f81568e048a5a273620395899d12d00bc00b9c66e9239a8ba94e0f8a7"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Editor/BlockoutSceneGenerator.cs.meta",
+   "bytes": 59,
+   "sha256": "b464505830196a60bbdfb92135f89af50386bdf2b172567742825cf1779cff30"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Editor/GeometryDumper.cs",
+   "bytes": 1966,
+   "sha256": "d6a30606cea361aa6a50289428bdff681615e0803eb8cd5dcfb675f22e71d1ce"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Editor/GeometryDumper.cs.meta",
+   "bytes": 59,
+   "sha256": "449821d60a85289948f80e1bae6a544894fc54358151cbf77400ad80d0b50cd1"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Editor/SceneCli.cs",
+   "bytes": 592,
+   "sha256": "dabd4295df9fc8aa3322fcb98b29437daa5d981edb069f97eb4c3a73bce18720"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Editor/SceneCli.cs.meta",
+   "bytes": 59,
+   "sha256": "fe733fab32049d68098415f344403042bf32ff960b9d59658d9dbdb9d9ae0dbc"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Editor/SetupUrp.cs",
+   "bytes": 3187,
+   "sha256": "c74ab07a0819306431d28a575198257a717a51f1527cff6ce6b4f043310d2fbd"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Editor/SetupUrp.cs.meta",
+   "bytes": 59,
+   "sha256": "37aacd65ceb47249b814092d10879ef235db10b25877a3b6c8aa5a1121f70d2c"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Interaction.meta",
+   "bytes": 172,
+   "sha256": "76788f11e9170160ffe07457438a560aed79a9f4abe4527611690167e2a5cd85"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Interaction/EngineSwitchController.cs",
+   "bytes": 4274,
+   "sha256": "8d8b3c837d08b545a328efb5c51473489c7217a2dee41a58bbd5d6dee0c7166a"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Interaction/EngineSwitchController.cs.meta",
+   "bytes": 59,
+   "sha256": "c620825d278fc3048dcfba6e269293c9f6be8224e5ffda2fd703d24c8a764059"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Interaction/HookedCoverController.cs",
+   "bytes": 1520,
+   "sha256": "0b5f07b657a463fdf2091f3e264222f37c889809cb4467524aaea7d42a3cd98e"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Interaction/HookedCoverController.cs.meta",
+   "bytes": 59,
+   "sha256": "c8eadca5824180cfe45998d1cdd5c3292d5d77efa561f9380316b8e5b30c8384"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Interaction/Interactable.cs",
+   "bytes": 4761,
+   "sha256": "c113f3c547b851b9897fa2df681c1e1526f4bccc186285a1ce2f60c75fd17988"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Interaction/Interactable.cs.meta",
+   "bytes": 59,
+   "sha256": "26d616cf88bff87b8f228e6f926a048c0890aff30a7f6c86a3d40a41321890a9"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Interaction/InteractionSystem.cs",
+   "bytes": 2571,
+   "sha256": "2802a611d1dfbf9cfb50b14f00094c3576ed3a6c00ce41834841b4cbc46d76fb"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Interaction/InteractionSystem.cs.meta",
+   "bytes": 59,
+   "sha256": "d222bc3394bcd0f05ec2c1ef1f4f088b16a84dfd6b72b67b5417876b2ab5f39f"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Interaction/SimpleHingedDoor.cs",
+   "bytes": 1665,
+   "sha256": "66783ec8d9bf3b24e2c11c7aa24939293ea360b29450bffac806bda86c5ae3a1"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Interaction/SimpleHingedDoor.cs.meta",
+   "bytes": 59,
+   "sha256": "998022e9d0856d36c8a07d9b22b60f75b059dea5091d8b0ab98dd52e3a827728"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Player.meta",
+   "bytes": 172,
+   "sha256": "2375dfa0123b4c9c38772fb1fbc1f88002f1faaff225a26aaa500788fa83cd0b"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Player/FirstPersonPlayer.cs",
+   "bytes": 4146,
+   "sha256": "afe3abfc8acf3a401cf625ee09eedbdecef71ee5b81e7a181aae861abc962d99"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Player/FirstPersonPlayer.cs.meta",
+   "bytes": 59,
+   "sha256": "bb8c115e15b6511f82ae03ef6e076743d03389d2bc4fbe9fe18c2945325116ff"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Tasks.meta",
+   "bytes": 172,
+   "sha256": "00644fd0c4d1cc2a0d228c117b191c40f430af0b4823c9e623a3263909bffc91"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Tasks/BengkelAlatBerat.Tasks.asmdef",
+   "bytes": 156,
+   "sha256": "0e71a3e516987f96cc6c26ac797634bf2cebbbc645a2634c040004c77e8ad93f"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Tasks/BengkelAlatBerat.Tasks.asmdef.meta",
+   "bytes": 166,
+   "sha256": "270ea0e87b215261017ebb0cd39d575d0478d25411a28fff47757c4bc5222995"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Tasks/StepSpec.cs",
+   "bytes": 2218,
+   "sha256": "5757a6739518688b9cd738ff066193bf488d25f5e2107b4a4ea61024d93979e7"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Tasks/StepSpec.cs.meta",
+   "bytes": 59,
+   "sha256": "ddcf73b35c852af3d28b8f084d00274ac571c9834d46820b98a67b1be700cb3a"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Tasks/TaskAction.cs",
+   "bytes": 761,
+   "sha256": "a1ae8f2afbc32a7782d70461a62a073b0ccda4cbaec393f83aab9059bd980b15"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Tasks/TaskAction.cs.meta",
+   "bytes": 59,
+   "sha256": "fa10fef265bfab790fe0ddcd7bf90b341d3fb8db241b40802ccac2ed9fcbca74"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Tasks/TaskDefinition.cs",
+   "bytes": 856,
+   "sha256": "0b21071391421a3e8bf0bb066ee4b784865ebc4706f4fd160498766c7f30f010"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Tasks/TaskDefinition.cs.meta",
+   "bytes": 59,
+   "sha256": "345e7ccfd466bb1f36269dd328ba7b696ad58c4ef5c896cd658ccad21373bff4"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Tasks/TaskRuntimeBridge.cs",
+   "bytes": 5041,
+   "sha256": "cc67087f30ed418ff1063e5a8b837a28a2be56acad9d4275ffe70cc9f1bd3c8c"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Tasks/TaskRuntimeBridge.cs.meta",
+   "bytes": 59,
+   "sha256": "63e9571002344298085c463e766b946e9dc3bf28989b41ad8b59bd3401086047"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Tasks/TaskValidationResult.cs",
+   "bytes": 929,
+   "sha256": "cb421293c22ebde36aaa1d34beb37cec631e6dca87ee86ef826951609965ec54"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Tasks/TaskValidationResult.cs.meta",
+   "bytes": 59,
+   "sha256": "d218cd499cda6d13bdc4edd6a2b52d0ac756ce5b414d54caf8e17ebd47a7f186"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Tasks/TaskValidator.cs",
+   "bytes": 7215,
+   "sha256": "adcd1d972200df5a8f1bc603769df807ec20b143fab841673006619da66ed5e1"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Tasks/TaskValidator.cs.meta",
+   "bytes": 59,
+   "sha256": "b93e7f4635768905c2de70c7f14504e5ac9bc7addac79e2df0a3bdaf783dbf92"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Tasks/TaskVocab.cs",
+   "bytes": 2364,
+   "sha256": "02663e83b993d08264fcdae5552b934a1f9b4d148ab18b17fb41863985d1c4ee"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Tasks/TaskVocab.cs.meta",
+   "bytes": 59,
+   "sha256": "43930be02f2512d4891ff413a3c43193a71dbe58736f38c195af5788484b1c41"
+  },
+  {
+   "path": "Assets/_Project/Scripts/UI.meta",
+   "bytes": 172,
+   "sha256": "b986304f94aee172b80ac3e67785f333a573f418dc4a749bb4bc348e0fc22232"
+  },
+  {
+   "path": "Assets/_Project/Scripts/UI/CrosshairUI.cs",
+   "bytes": 752,
+   "sha256": "a19ee3a25f42e3a63fd553565382f414d125030882480768179542868081bf9e"
+  },
+  {
+   "path": "Assets/_Project/Scripts/UI/CrosshairUI.cs.meta",
+   "bytes": 59,
+   "sha256": "aa7243a634262b37e69179a472cdd0e2acf8b34a1848e49aca12626d7322eb8e"
+  },
+  {
+   "path": "Assets/_Project/Scripts/UI/HudController.cs",
+   "bytes": 4796,
+   "sha256": "7ca95fc6f3fc3ae5856fa136f1fb5fda4b8dc0a0117caee9ecfbc4f8a05547dc"
+  },
+  {
+   "path": "Assets/_Project/Scripts/UI/HudController.cs.meta",
+   "bytes": 59,
+   "sha256": "9621f9ec6b235ae30469ad50cdf0a0cb5bfd5cef60ce4a51ca4df43efebb69b2"
+  },
+  {
+   "path": "Assets/_Project/Tests.meta",
+   "bytes": 172,
+   "sha256": "b0fd35ca189e128aaea9c3561c7b9fa8ad72d55a60c900754af0afa4b1880b94"
+  },
+  {
+   "path": "Assets/_Project/Tests/EditMode.meta",
+   "bytes": 172,
+   "sha256": "c1982c495f91202d90eeb173cf03834a73f1d2dadbb15521e0a256a6da492ac8"
+  },
+  {
+   "path": "Assets/_Project/Tests/EditMode/BengkelAlatBerat.Tests.EditMode.asmdef",
+   "bytes": 326,
+   "sha256": "9a0dc29d7eba717938b933c41c466830503929a9409c7e9f90bc1d05daa2e4f1"
+  },
+  {
+   "path": "Assets/_Project/Tests/EditMode/BengkelAlatBerat.Tests.EditMode.asmdef.meta",
+   "bytes": 166,
+   "sha256": "9cf03766860661079ab93369364cfdb6aea12019d7df536bd66905173bb4ffef"
+  },
+  {
+   "path": "Assets/_Project/Tests/EditMode/TaskEngineTests.cs",
+   "bytes": 5522,
+   "sha256": "f9e756546c89fea779a004652f2a11a5bfcf35b46b36561dfb992395b0b8fff5"
+  },
+  {
+   "path": "Assets/_Project/Tests/EditMode/TaskEngineTests.cs.meta",
+   "bytes": 59,
+   "sha256": "94212f330f631b44974aa0d3e46c60e84bd6dd304efbf24e151164118ddae85f"
+  },
+  {
+   "path": "Assets/_Project/Tests/PlayMode.meta",
+   "bytes": 172,
+   "sha256": "5510485e21874d6f227a1b6c8f9711351a6968a85e393b8da64b31026f3d25a7"
+  },
+  {
+   "path": "Assets/_Project/Tests/PlayMode/BengkelAlatBerat.Tests.PlayMode.asmdef",
+   "bytes": 374,
+   "sha256": "a75f492c1ba17e701b9bf2bb8c990a98ea8d6e5c05baef4739e13f7e6d3e8f1f"
+  },
+  {
+   "path": "Assets/_Project/Tests/PlayMode/BengkelAlatBerat.Tests.PlayMode.asmdef.meta",
+   "bytes": 166,
+   "sha256": "2adb7d33e55a02feb2a2df468e35601c57ffb9912638201f8e6d492ecdcd5ed7"
+  },
+  {
+   "path": "Assets/_Project/Tests/PlayMode/SceneSmokeTests.cs",
+   "bytes": 3188,
+   "sha256": "9b8602d93fd1c348f8ea7d3e32f25adbd2e920825ca55c51f0396829e5a233c8"
+  },
+  {
+   "path": "Assets/_Project/Tests/PlayMode/SceneSmokeTests.cs.meta",
+   "bytes": 59,
+   "sha256": "b47062dda9b27bc9705cd1d3ae8b083d6c074720a07a8da716761810b565bfd5"
+  },
+  {
+   "path": "Packages/manifest.json",
+   "bytes": 390,
+   "sha256": "b5218d9f3c4b3d3fce0a6845ca3c8eecf23c58f302068a040e45c012348a29e0"
+  },
+  {
+   "path": "Packages/packages-lock.json",
+   "bytes": 6966,
+   "sha256": "579599837afd0023c51747ce7e57c8e30d3022475df20ccbf8cb90c85fe13757"
+  },
+  {
+   "path": "ProjectSettings/AudioManager.asset",
+   "bytes": 523,
+   "sha256": "9543c41dbfc7d3951217c4dd9481ed026eb8e529b85ecf4463969a0fea747729"
+  },
+  {
+   "path": "ProjectSettings/ClusterInputManager.asset",
+   "bytes": 114,
+   "sha256": "40e65dd214bf254955d2c8829ca8ce2130fd3510485560ce012e9a1ddd93e623"
+  },
+  {
+   "path": "ProjectSettings/DynamicsManager.asset",
+   "bytes": 1574,
+   "sha256": "d102dd312ef330f5e5ca255c070fb34f68f59ec633d1e9fd67e2f2f6f88f66c8"
+  },
+  {
+   "path": "ProjectSettings/EditorBuildSettings.asset",
+   "bytes": 293,
+   "sha256": "63646727ff8d708b31e32a5d03405c839378310254a4f5f9e0ef4d9ecdd78ddb"
+  },
+  {
+   "path": "ProjectSettings/EditorSettings.asset",
+   "bytes": 1603,
+   "sha256": "4a87c54b3541c7bd242aad68c3fc28661083db1117ec56149694ee592156415e"
+  },
+  {
+   "path": "ProjectSettings/GraphicsSettings.asset",
+   "bytes": 2615,
+   "sha256": "7210fbce79cdf9a699d19f5574ea8c8aa4a6ff23a8f764e26677e6c0e99a2a96"
+  },
+  {
+   "path": "ProjectSettings/InputManager.asset",
+   "bytes": 9754,
+   "sha256": "60c83ae48e29a782141f99032eb38e803d18475124ff5224fbd1fd81b233f051"
+  },
+  {
+   "path": "ProjectSettings/MemorySettings.asset",
+   "bytes": 1192,
+   "sha256": "1e8379a461b10ae09f3f696911088c16875d63e87ed5f2d95df9e1892703f9fd"
+  },
+  {
+   "path": "ProjectSettings/MultiplayerManager.asset",
+   "bytes": 232,
+   "sha256": "ce4075d7a7dd8ac7ffe55de2427692c63f90dae398208bd80cec0f27cbe09f4b"
+  },
+  {
+   "path": "ProjectSettings/NavMeshAreas.asset",
+   "bytes": 1361,
+   "sha256": "7ebbf8f53b8033104e1878b95ca07a28d0954092d81c220f14196a42f651e658"
+  },
+  {
+   "path": "ProjectSettings/PackageManagerSettings.asset",
+   "bytes": 1132,
+   "sha256": "8f19147a8cca86d1b47fa1af6cd2e2d45b16747f409f55b61cde7dc2bc4c599d"
+  },
+  {
+   "path": "ProjectSettings/Physics2DSettings.asset",
+   "bytes": 1862,
+   "sha256": "1cfc0c8fbceec604fd7cd2a06c04ff05dddee6335b75c92b0f5715ad80ba9490"
+  },
+  {
+   "path": "ProjectSettings/PresetManager.asset",
+   "bytes": 146,
+   "sha256": "29c125923fe6e29f90190d4fce1c82d660e7051546e2c9d02908d18c9cf2436c"
+  },
+  {
+   "path": "ProjectSettings/ProjectSettings.asset",
+   "bytes": 20571,
+   "sha256": "7a8e941e944ada0fc6184be425f7f44bde0c38a18183541535cab8ce15316d9b"
+  },
+  {
+   "path": "ProjectSettings/ProjectVersion.txt",
+   "bytes": 85,
+   "sha256": "4c5c83b324e4beafbe03132a68b0e9d87e93d6a11e687f6cb5c0fc514219e154"
+  },
+  {
+   "path": "ProjectSettings/QualitySettings.asset",
+   "bytes": 10138,
+   "sha256": "5ecd99a7e3e5bb7d344665c8aabd98a8d0110e1cadc8fc0f33a0a80e1ac5550c"
+  },
+  {
+   "path": "ProjectSettings/SceneTemplateSettings.json",
+   "bytes": 3535,
+   "sha256": "bb9098b3bfcde78d93e264b96f7b77b5430e64e8c57a7aad7f5a5d9c3945e16a"
+  },
+  {
+   "path": "ProjectSettings/ShaderGraphSettings.asset",
+   "bytes": 633,
+   "sha256": "6fead5a816c4eed70f224d5472340ecf1ea0b4de4f87d5926bb17fa10ffb3dc9"
+  },
+  {
+   "path": "ProjectSettings/TagManager.asset",
+   "bytes": 411,
+   "sha256": "da4b5eefc927f8b91bcf9e56a186d2b852f49d9cbe91d466638d26c79d6a83ce"
+  },
+  {
+   "path": "ProjectSettings/TimeManager.asset",
+   "bytes": 305,
+   "sha256": "3396f52fdc16d445024e01d7a2d99db6f0a37569d1d73c0302e9ffb857d90287"
+  },
+  {
+   "path": "ProjectSettings/URPProjectSettings.asset",
+   "bytes": 557,
+   "sha256": "68d75e5e1502dd7a4c18b7306430916b5ee8dadfdb0fbb588893fe38eaa2c056"
+  },
+  {
+   "path": "ProjectSettings/UnityConnectSettings.asset",
+   "bytes": 1063,
+   "sha256": "11251dae0356b6f43dd2c67bb511f6b7ecda4e5de425186bba3297e6f3dc1c6f"
+  },
+  {
+   "path": "ProjectSettings/VFXManager.asset",
+   "bytes": 525,
+   "sha256": "2973a6af930e142f62cde00076beda8a3cc3a66d9bfcde7a58ba7d4be2251c26"
+  },
+  {
+   "path": "ProjectSettings/VersionControlSettings.asset",
+   "bytes": 172,
+   "sha256": "e199cdfa6a8f2bf33cfd47e549198f13e3eb2a5099e908fdb4e0f14d939ccc6b"
+  },
+  {
+   "path": "README.md",
+   "bytes": 10752,
+   "sha256": "eecb8273cbca6a678ae3c12002f7b37c9c8b31f1da2bc1bb513d552dc61bec0f"
+  },
+  {
+   "path": "Tools/core-selftest/CoreSelftest.csproj",
+   "bytes": 1217,
+   "sha256": "806e93ac6f2624070505e52274b089e122beec3243cab687254d87bcfe161968"
+  },
+  {
+   "path": "Tools/core-selftest/Program.cs",
+   "bytes": 8855,
+   "sha256": "520cc858adf9718c285b85b0de1eeda61fe9c75d4839f6fa4703a67e48c6982a"
+  },
+  {
+   "path": "Tools/geometry-verify/README.md",
+   "bytes": 2874,
+   "sha256": "54569e3933d9243f07e70f1dc0cc436b70b224af60a72ad4f24b7b21132bff00"
+  },
+  {
+   "path": "Tools/geometry-verify/bucket_design.py",
+   "bytes": 3294,
+   "sha256": "0964b97725ea34fb01e0e7cdf01b0946dff819ab98e3550c13c2408af24eadf5"
+  },
+  {
+   "path": "Tools/geometry-verify/compare_v12.py",
+   "bytes": 4792,
+   "sha256": "1ac000c72fb718662782c28131b18bd2935b19bfb5ef5f313542b23480977d22"
+  },
+  {
+   "path": "Tools/geometry-verify/render_boom_zoom.py",
+   "bytes": 4627,
+   "sha256": "5004b1985106330f404e20596ca5a815f4b822f9b9221b15db06f873bf035198"
+  },
+  {
+   "path": "Tools/geometry-verify/render_ortho2.py",
+   "bytes": 7516,
+   "sha256": "ae0e1a4fdc697a640607e202fe27181f7a1af3cddd2babf2a1541b8fb5abc9b2"
+  },
+  {
+   "path": "Tools/geometry-verify/side_check.py",
+   "bytes": 3512,
+   "sha256": "1dcacd7883226997b71146af34f79c2beceaee34ff5a7c722198bec9f75a0c04"
+  },
+  {
+   "path": "docs/CHANGELOG.md",
+   "bytes": 5791,
+   "sha256": "cbc26999710c7f3311169b00ac2553573a8e4674b860039522c821599a6c0dd6"
+  },
+  {
+   "path": "docs/GDD_Tahap1.md",
+   "bytes": 12106,
+   "sha256": "c9b4f62abc84c1b964b64c38346244fb466c1a8054342107fbba8ef92b6039dc"
+  },
+  {
+   "path": "docs/test-results/editmode-results.xml",
+   "bytes": 8409,
+   "sha256": "2e8d29be07f5546bd4fa11c13b7d6682b74e1805ab6b35e125ab018b132c53d9"
+  },
+  {
+   "path": "docs/test-results/playmode-results.xml",
+   "bytes": 3354,
+   "sha256": "9f25011f76b337a57f32593a437aa8c122386fd94d850a9a3dc0b1c9d15b935d"
+  },
+  {
+   "path": "docs/v12-geometry.png",
+   "bytes": 131585,
+   "sha256": "9d532287a8a0ff0ea6808253d2eb1cd923cf0c95e6057bc673d83cf8d6128d01"
+  },
+  {
+   "path": "docs/v12-side-view.png",
+   "bytes": 83848,
+   "sha256": "5f612f82d8c4ac5bd3e1e6b65e535309ba2abffede79e6807e3a85555cda8731"
+  }
+ ],
+ "note": "Verifikasi: python -c \"import hashlib,json;[...]\" — lihat MANIFEST.md"
+}

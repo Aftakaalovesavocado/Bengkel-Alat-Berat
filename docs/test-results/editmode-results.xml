@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="9" result="Passed" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-09-10 16:14:11Z" end-time="2026-09-10 16:14:12Z" duration="0.0574627">
+  <test-suite type="TestSuite" id="1000" name="BengkelAlatBerat" fullname="BengkelAlatBerat" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-09-10 16:14:11Z" end-time="2026-09-10 16:14:12Z" duration="0.057463" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1011" name="BengkelAlatBerat.Tests.EditMode.dll" fullname="<PROJECT_ROOT>/Library/ScriptAssemblies/BengkelAlatBerat.Tests.EditMode.dll" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-09-10 16:14:11Z" end-time="2026-09-10 16:14:12Z" duration="0.049640" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="14988" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1012" name="BengkelAlatBerat" fullname="BengkelAlatBerat" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-09-10 16:14:11Z" end-time="2026-09-10 16:14:12Z" duration="0.049215" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1013" name="Tests" fullname="BengkelAlatBerat.Tests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-09-10 16:14:11Z" end-time="2026-09-10 16:14:12Z" duration="0.048920" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="TaskEngineTests" fullname="BengkelAlatBerat.Tests.TaskEngineTests" classname="BengkelAlatBerat.Tests.TaskEngineTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-09-10 16:14:11Z" end-time="2026-09-10 16:14:12Z" duration="0.047803" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1006" name="Jalur_Benar_End_To_End_MainFilter" fullname="BengkelAlatBerat.Tests.TaskEngineTests.Jalur_Benar_End_To_End_MainFilter" methodname="Jalur_Benar_End_To_End_MainFilter" classname="BengkelAlatBerat.Tests.TaskEngineTests" runstate="Runnable" seed="1684865694" result="Passed" start-time="2026-09-10 16:14:11Z" end-time="2026-09-10 16:14:11Z" duration="0.021410" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1007" name="Jalur_Benar_End_To_End_OilFilter" fullname="BengkelAlatBerat.Tests.TaskEngineTests.Jalur_Benar_End_To_End_OilFilter" methodname="Jalur_Benar_End_To_End_OilFilter" classname="BengkelAlatBerat.Tests.TaskEngineTests" runstate="Runnable" seed="1281440150" result="Passed" start-time="2026-09-10 16:14:11Z" end-time="2026-09-10 16:14:11Z" duration="0.000527" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1005" name="Jalur_Benar_End_To_End_PreFilter" fullname="BengkelAlatBerat.Tests.TaskEngineTests.Jalur_Benar_End_To_End_PreFilter" methodname="Jalur_Benar_End_To_End_PreFilter" classname="BengkelAlatBerat.Tests.TaskEngineTests" runstate="Runnable" seed="1297524426" result="Passed" start-time="2026-09-10 16:14:11Z" end-time="2026-09-10 16:14:11Z" duration="0.000316" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1008" name="Lepas_Filter_Sebelum_Mesin_Mati_Ditolak_Dan_Mengarahkan" fullname="BengkelAlatBerat.Tests.TaskEngineTests.Lepas_Filter_Sebelum_Mesin_Mati_Ditolak_Dan_Mengarahkan" methodname="Lepas_Filter_Sebelum_Mesin_Mati_Ditolak_Dan_Mengarahkan" classname="BengkelAlatBerat.Tests.TaskEngineTests" runstate="Runnable" seed="349173721" result="Passed" start-time="2026-09-10 16:14:11Z" end-time="2026-09-10 16:14:11Z" duration="0.000997" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1010" name="Part_Decoy_Ditolak_Part_Benar_Diterima" fullname="BengkelAlatBerat.Tests.TaskEngineTests.Part_Decoy_Ditolak_Part_Benar_Diterima" methodname="Part_Decoy_Ditolak_Part_Benar_Diterima" classname="BengkelAlatBerat.Tests.TaskEngineTests" runstate="Runnable" seed="578176144" result="Passed" start-time="2026-09-10 16:14:11Z" end-time="2026-09-10 16:14:11Z" duration="0.000434" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1002" name="Semua_TargetName_SOP_Ada_Di_Daftar_Kontrak_Scene" fullname="BengkelAlatBerat.Tests.TaskEngineTests.Semua_TargetName_SOP_Ada_Di_Daftar_Kontrak_Scene" methodname="Semua_TargetName_SOP_Ada_Di_Daftar_Kontrak_Scene" classname="BengkelAlatBerat.Tests.TaskEngineTests" runstate="Runnable" seed="613203368" result="Passed" start-time="2026-09-10 16:14:11Z" end-time="2026-09-10 16:14:11Z" duration="0.001879" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1009" name="Setelah_Ditolak_Jalur_Benar_Tetap_Bisa_Dilanjutkan" fullname="BengkelAlatBerat.Tests.TaskEngineTests.Setelah_Ditolak_Jalur_Benar_Tetap_Bisa_Dilanjutkan" methodname="Setelah_Ditolak_Jalur_Benar_Tetap_Bisa_Dilanjutkan" classname="BengkelAlatBerat.Tests.TaskEngineTests" runstate="Runnable" seed="1969329998" result="Passed" start-time="2026-09-10 16:14:11Z" end-time="2026-09-10 16:14:11Z" duration="0.000345" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1003" name="Setiap_SelectPart_Punya_Decoy_Yang_Juga_Objek_Nyata" fullname="BengkelAlatBerat.Tests.TaskEngineTests.Setiap_SelectPart_Punya_Decoy_Yang_Juga_Objek_Nyata" methodname="Setiap_SelectPart_Punya_Decoy_Yang_Juga_Objek_Nyata" classname="BengkelAlatBerat.Tests.TaskEngineTests" runstate="Runnable" seed="608388667" result="Passed" start-time="2026-09-10 16:14:12Z" end-time="2026-09-10 16:14:12Z" duration="0.003333" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1004" name="StepId_Unik_Dan_Berprefiks_Konsisten" fullname="BengkelAlatBerat.Tests.TaskEngineTests.StepId_Unik_Dan_Berprefiks_Konsisten" methodname="StepId_Unik_Dan_Berprefiks_Konsisten" classname="BengkelAlatBerat.Tests.TaskEngineTests" runstate="Runnable" seed="56178492" result="Passed" start-time="2026-09-10 16:14:12Z" end-time="2026-09-10 16:14:12Z" duration="0.001282" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: %LOCALAPPDATA%\LocalLow/DefaultCompany/BengkelAlatBerat\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

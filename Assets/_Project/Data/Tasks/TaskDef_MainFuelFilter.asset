@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6be727f296ce4d244b540aba1edede42, type: 3}
+  m_Name: TaskDef_MainFuelFilter
+  m_EditorClassIdentifier: BengkelAlatBerat.Tasks::BengkelAlatBerat.Tasks.TaskDefinition
+  TaskId: TaskDef_MainFuelFilter
+  Title: Ganti Main Fuel Filter
+  Goal: Ganti elemen filter utama jalur solar sebelum injection pump/common rail.
+  SafetyNote: "Common rail sangat sensitif kotoran \u2014 jaga kebersihan komponen
+    & tangan."
+  Steps:
+  - StepId: MF-01
+    Action: 1
+    TargetName: EngineSwitch
+    Description: 'Safety gate: mesin mati sebelum membuka hood.'
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: MF-02
+    Action: 4
+    TargetName: Upper_SideCover
+    Description: "Buka side cover kanan \u2014 main filter ada di bank filter belakang
+      tangki hidraulik."
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: MF-03
+    Action: 6
+    TargetName: DrainPanPoint_MainFilter
+    Description: Antisipasi solar tumpah saat melepas cartridge.
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: MF-04
+    Action: 18
+    TargetName: NewFilter_MainFuel
+    Description: "Common rail SANGAT sensitif kotoran \u2014 ambil dari meja part:
+      yang berlabel OEM sesuai parts book, jangan yang sekadar mirip."
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts:
+    - NewFilter_DecoyA
+    - NewFilter_DecoyB
+    WaitSeconds: 0
+  - StepId: MF-05
+    Action: 13
+    TargetName: Engine_MainFilter
+    Description: Cartridge single-piece, putar CCW.
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: MF-06
+    Action: 14
+    TargetName: MainFilter_Seat
+    Description: Kebersihan ekstra di titik ini.
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: MF-07
+    Action: 15
+    TargetName: NewFilter_MainFuel
+    Description: Seal baru dioles tipis sebelum dipasang.
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: MF-08
+    Action: 16
+    TargetName: Engine_MainFilter
+    Description: "Tangan saja \u2014 jangan pakai tool."
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: MF-09
+    Action: 17
+    TargetName: PrimerPump
+    Description: Priming ulang wajib setiap sistem fuel dibuka.
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-09-10 16:14:42Z" end-time="2026-09-10 16:14:42Z" duration="0.4602011">
+  <test-suite type="TestSuite" id="1009" name="BengkelAlatBerat" fullname="BengkelAlatBerat" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-09-10 16:14:42Z" end-time="2026-09-10 16:14:42Z" duration="0.460201" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1003" name="BengkelAlatBerat.Tests.PlayMode.dll" fullname="<PROJECT_ROOT>/Library/ScriptAssemblies/BengkelAlatBerat.Tests.PlayMode.dll" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-09-10 16:14:42Z" end-time="2026-09-10 16:14:42Z" duration="0.451906" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="3212" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1004" name="BengkelAlatBerat" fullname="BengkelAlatBerat" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-09-10 16:14:42Z" end-time="2026-09-10 16:14:42Z" duration="0.451397" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1005" name="Tests" fullname="BengkelAlatBerat.Tests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-09-10 16:14:42Z" end-time="2026-09-10 16:14:42Z" duration="0.451088" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="SceneSmokeTests" fullname="BengkelAlatBerat.Tests.SceneSmokeTests" classname="BengkelAlatBerat.Tests.SceneSmokeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-09-10 16:14:42Z" end-time="2026-09-10 16:14:42Z" duration="0.450119" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1002" name="Workshop_Scene_Wiring_End_To_End" fullname="BengkelAlatBerat.Tests.SceneSmokeTests.Workshop_Scene_Wiring_End_To_End" methodname="Workshop_Scene_Wiring_End_To_End" classname="BengkelAlatBerat.Tests.SceneSmokeTests" runstate="Runnable" seed="234076207" result="Passed" start-time="2026-09-10 16:14:42Z" end-time="2026-09-10 16:14:42Z" duration="0.436855" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: %LOCALAPPDATA%\LocalLow/DefaultCompany/BengkelAlatBerat\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

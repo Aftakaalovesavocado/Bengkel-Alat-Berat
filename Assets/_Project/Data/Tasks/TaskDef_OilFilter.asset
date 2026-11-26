@@ -1,0 +1,144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6be727f296ce4d244b540aba1edede42, type: 3}
+  m_Name: TaskDef_OilFilter
+  m_EditorClassIdentifier: BengkelAlatBerat.Tasks::BengkelAlatBerat.Tasks.TaskDefinition
+  TaskId: TaskDef_OilFilter
+  Title: Ganti Oil Filter + Oli Mesin
+  Goal: Kuras oli lama, ganti filter oli spin-on, isi oli baru sesuai level.
+  SafetyNote: "Oli panas saat unit baru bekerja \u2014 tunggu sampai aman sebelum
+    membuka drain."
+  Steps:
+  - StepId: OF-01
+    Action: 1
+    TargetName: EngineSwitch
+    Description: Mesin mati dulu.
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: OF-02
+    Action: 3
+    TargetName: EngineSwitch
+    Description: "Oli mesin panas kalau unit baru dipakai \u2014 tunggu sampai aman."
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: OF-03
+    Action: 4
+    TargetName: Upper_SideCover
+    Description: Buka side cover kanan untuk akses oil filter di bank filter.
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: OF-04
+    Action: 6
+    TargetName: DrainPanPoint_OilFilter
+    Description: Penampung oli bekas.
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: OF-05
+    Action: 9
+    TargetName: OilDrainPlug
+    Description: Buang oli lama sampai TUNTAS menetes.
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: OF-06
+    Action: 18
+    TargetName: NewFilter_Oil
+    Description: "Spin-on sesuai spesifikasi unit ini \u2014 cocokkan label di meja
+      part, bukan bentuk."
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts:
+    - NewFilter_DecoyA
+    - NewFilter_DecoyB
+    WaitSeconds: 0
+  - StepId: OF-07
+    Action: 13
+    TargetName: Engine_OilFilter
+    Description: "Filter kaleng, putar CCW \u2014 hati-hati isinya masih sisa oli."
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: OF-08
+    Action: 14
+    TargetName: OilFilter_Seat
+    Description: Bersihkan dudukan di blok mesin.
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: OF-09
+    Action: 15
+    TargetName: NewFilter_Oil
+    Description: Oles tipis oli baru ke gasket karet.
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: OF-10
+    Action: 16
+    TargetName: Engine_OilFilter
+    Description: "Tangan: sentuh dudukan + \xB13/4 putaran."
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: OF-11
+    Action: 10
+    TargetName: OilDrainPlug
+    Description: Jangan lupa tutup drain plug sebelum isi oli baru!
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: OF-12
+    Action: 11
+    TargetName: OilFillerCap
+    Description: Isi sampai level sesuai spesifikasi (angka final menunggu validasi
+      manual).
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: OF-13
+    Action: 12
+    TargetName: Dipstick
+    Description: Cek level dengan dipstick.
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: OF-14
+    Action: 19
+    TargetName: EngineSwitch
+    Description: Idle sebentar, periksa bocor di sekitar filter baru.
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0
+  - StepId: OF-15
+    Action: 12
+    TargetName: Dipstick
+    Description: Setelah mesin mati & oli turun ke oil pan, cek ulang levelnya.
+    SafetyNote: 
+    CorrectPart: 
+    DecoyParts: []
+    WaitSeconds: 0

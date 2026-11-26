@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>BengkelCoreSelftest</AssemblyName>
+    <RootNamespace>BengkelCoreSelftest</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../Assets/_Project/Scripts/Tasks/TaskAction.cs" Link="TaskAction.cs" />
+    <Compile Include="../../Assets/_Project/Scripts/Tasks/StepSpec.cs" Link="StepSpec.cs" />
+    <Compile Include="../../Assets/_Project/Scripts/Tasks/TaskValidationResult.cs" Link="TaskValidationResult.cs" />
+    <Compile Include="../../Assets/_Project/Scripts/Tasks/TaskVocab.cs" Link="TaskVocab.cs" />
+    <Compile Include="../../Assets/_Project/Scripts/Tasks/TaskValidator.cs" Link="TaskValidator.cs" />
+    <Compile Include="../../Assets/_Project/Scripts/Content/ProcedureCatalog.cs" Link="ProcedureCatalog.cs" />
+    <Compile Include="../../Assets/_Project/Scripts/Content/SceneContract.cs" Link="SceneContract.cs" />
+    <Compile Include="Program.cs" Link="Program.cs" />
+  </ItemGroup>
+</Project>
