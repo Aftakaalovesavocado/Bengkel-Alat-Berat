@@ -1,23 +1,168 @@
 <?xml version="1.0" encoding="utf-8"?>
-<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-09-10 16:14:42Z" end-time="2026-09-10 16:14:42Z" duration="0.4602011">
-  <test-suite type="TestSuite" id="1009" name="BengkelAlatBerat" fullname="BengkelAlatBerat" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-09-10 16:14:42Z" end-time="2026-09-10 16:14:42Z" duration="0.460201" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+<test-run id="2" testcasecount="18" result="Passed" total="18" passed="18" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-01 12:45:41Z" end-time="2026-12-01 12:45:43Z" duration="1.9997147">
+  <test-suite type="TestSuite" id="1033" name="BengkelAlatBerat" fullname="BengkelAlatBerat" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-12-01 12:45:41Z" end-time="2026-12-01 12:45:43Z" duration="1.999715" total="18" passed="18" failed="0" inconclusive="0" skipped="0" asserts="0">
     <properties>
       <property name="platform" value="PlayMode" />
     </properties>
-    <test-suite type="Assembly" id="1003" name="BengkelAlatBerat.Tests.PlayMode.dll" fullname="<PROJECT_ROOT>/Library/ScriptAssemblies/BengkelAlatBerat.Tests.PlayMode.dll" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-09-10 16:14:42Z" end-time="2026-09-10 16:14:42Z" duration="0.451906" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <test-suite type="Assembly" id="1004" name="BengkelAlatBerat.Tests.PC200CompletePlay.dll" fullname="PROJECT_ROOT/Library/ScriptAssemblies/BengkelAlatBerat.Tests.PC200CompletePlay.dll" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-01 12:45:41Z" end-time="2026-12-01 12:45:42Z" duration="1.230390" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
       <properties>
-        <property name="_PID" value="3212" />
+        <property name="_PID" value="17160" />
         <property name="_APPDOMAIN" value="Unity Child Domain" />
         <property name="platform" value="PlayMode" />
         <property name="EditorOnly" value="False" />
       </properties>
-      <test-suite type="TestSuite" id="1004" name="BengkelAlatBerat" fullname="BengkelAlatBerat" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-09-10 16:14:42Z" end-time="2026-09-10 16:14:42Z" duration="0.451397" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <test-suite type="TestSuite" id="1005" name="BengkelAlatBerat" fullname="BengkelAlatBerat" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-01 12:45:41Z" end-time="2026-12-01 12:45:42Z" duration="1.229547" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
         <properties />
-        <test-suite type="TestSuite" id="1005" name="Tests" fullname="BengkelAlatBerat.Tests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-09-10 16:14:42Z" end-time="2026-09-10 16:14:42Z" duration="0.451088" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <test-suite type="TestSuite" id="1006" name="Tests" fullname="BengkelAlatBerat.Tests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-01 12:45:41Z" end-time="2026-12-01 12:45:42Z" duration="1.229020" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
           <properties />
-          <test-suite type="TestFixture" id="1001" name="SceneSmokeTests" fullname="BengkelAlatBerat.Tests.SceneSmokeTests" classname="BengkelAlatBerat.Tests.SceneSmokeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-09-10 16:14:42Z" end-time="2026-09-10 16:14:42Z" duration="0.450119" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <test-suite type="TestFixture" id="1001" name="PC200CompletePlayTests" fullname="BengkelAlatBerat.Tests.PC200CompletePlayTests" classname="BengkelAlatBerat.Tests.PC200CompletePlayTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-01 12:45:41Z" end-time="2026-12-01 12:45:42Z" duration="1.227518" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
             <properties />
-            <test-case id="1002" name="Workshop_Scene_Wiring_End_To_End" fullname="BengkelAlatBerat.Tests.SceneSmokeTests.Workshop_Scene_Wiring_End_To_End" methodname="Workshop_Scene_Wiring_End_To_End" classname="BengkelAlatBerat.Tests.SceneSmokeTests" runstate="Runnable" seed="234076207" result="Passed" start-time="2026-09-10 16:14:42Z" end-time="2026-09-10 16:14:42Z" duration="0.436855" asserts="0">
+            <test-case id="1003" name="ClickableControlsOperateTheVerySameAccessPartsAndRespectInterlocks" fullname="BengkelAlatBerat.Tests.PC200CompletePlayTests.ClickableControlsOperateTheVerySameAccessPartsAndRespectInterlocks" methodname="ClickableControlsOperateTheVerySameAccessPartsAndRespectInterlocks" classname="BengkelAlatBerat.Tests.PC200CompletePlayTests" runstate="Runnable" seed="1303688066" result="Passed" start-time="2026-12-01 12:45:41Z" end-time="2026-12-01 12:45:42Z" duration="1.012673" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1002" name="KeyboardVisitsEveryStageWithoutChangingSpecimenOrLosingOtherAccessStates" fullname="BengkelAlatBerat.Tests.PC200CompletePlayTests.KeyboardVisitsEveryStageWithoutChangingSpecimenOrLosingOtherAccessStates" methodname="KeyboardVisitsEveryStageWithoutChangingSpecimenOrLosingOtherAccessStates" classname="BengkelAlatBerat.Tests.PC200CompletePlayTests" runstate="Runnable" seed="1894879622" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:42Z" duration="0.194808" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1027" name="BengkelAlatBerat.Tests.PlayMode.dll" fullname="PROJECT_ROOT/Library/ScriptAssemblies/BengkelAlatBerat.Tests.PlayMode.dll" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:43Z" duration="0.758026" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="17160" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1028" name="BengkelAlatBerat" fullname="BengkelAlatBerat" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:43Z" duration="0.756549" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1029" name="Tests" fullname="BengkelAlatBerat.Tests" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:43Z" duration="0.755599" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1007" name="PC200InspectionOrbitTests" fullname="BengkelAlatBerat.Tests.PC200InspectionOrbitTests" classname="BengkelAlatBerat.Tests.PC200InspectionOrbitTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:42Z" duration="0.025110" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1008" name="OrbitAndZoomChangeOnlyTheCameraAndResetReturnsHome" fullname="BengkelAlatBerat.Tests.PC200InspectionOrbitTests.OrbitAndZoomChangeOnlyTheCameraAndResetReturnsHome" methodname="OrbitAndZoomChangeOnlyTheCameraAndResetReturnsHome" classname="BengkelAlatBerat.Tests.PC200InspectionOrbitTests" runstate="Runnable" seed="565323392" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:42Z" duration="0.008523" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1010" name="PortraitResizePreservesTheServicePhotoWidthWithoutMouseInput" fullname="BengkelAlatBerat.Tests.PC200InspectionOrbitTests.PortraitResizePreservesTheServicePhotoWidthWithoutMouseInput" methodname="PortraitResizePreservesTheServicePhotoWidthWithoutMouseInput" classname="BengkelAlatBerat.Tests.PC200InspectionOrbitTests" runstate="Runnable" seed="1874038912" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:42Z" duration="0.006929" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1009" name="ReloadingAnOpenDisplayKeepsTheClosedPoseForEveryView" fullname="BengkelAlatBerat.Tests.PC200InspectionOrbitTests.ReloadingAnOpenDisplayKeepsTheClosedPoseForEveryView" methodname="ReloadingAnOpenDisplayKeepsTheClosedPoseForEveryView" classname="BengkelAlatBerat.Tests.PC200InspectionOrbitTests" runstate="Runnable" seed="214991215" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:42Z" duration="0.007676" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1011" name="PC200Stage3PlayTests" fullname="BengkelAlatBerat.Tests.PC200Stage3PlayTests" classname="BengkelAlatBerat.Tests.PC200Stage3PlayTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:42Z" duration="0.102228" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1016" name="AwakeDoesNotResampleAnOpenDisplayAsItsClosedPose" fullname="BengkelAlatBerat.Tests.PC200Stage3PlayTests.AwakeDoesNotResampleAnOpenDisplayAsItsClosedPose" methodname="AwakeDoesNotResampleAnOpenDisplayAsItsClosedPose" classname="BengkelAlatBerat.Tests.PC200Stage3PlayTests" runstate="Runnable" seed="1827874211" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:42Z" duration="0.011592" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1018" name="DrainControlsAreIndependentAndInaccessibleBehindThePlate" fullname="BengkelAlatBerat.Tests.PC200Stage3PlayTests.DrainControlsAreIndependentAndInaccessibleBehindThePlate" methodname="DrainControlsAreIndependentAndInaccessibleBehindThePlate" classname="BengkelAlatBerat.Tests.PC200Stage3PlayTests" runstate="Runnable" seed="644201429" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:42Z" duration="0.004795" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1017" name="FuelActionPosesOnlyTheLeverAndExitingRestoresIt" fullname="BengkelAlatBerat.Tests.PC200Stage3PlayTests.FuelActionPosesOnlyTheLeverAndExitingRestoresIt" methodname="FuelActionPosesOnlyTheLeverAndExitingRestoresIt" classname="BengkelAlatBerat.Tests.PC200Stage3PlayTests" runstate="Runnable" seed="1943692937" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:42Z" duration="0.003106" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1013" name="InitialPhotoLooksDownOnBothNamedTopGroups" fullname="BengkelAlatBerat.Tests.PC200Stage3PlayTests.InitialPhotoLooksDownOnBothNamedTopGroups" methodname="InitialPhotoLooksDownOnBothNamedTopGroups" classname="BengkelAlatBerat.Tests.PC200Stage3PlayTests" runstate="Runnable" seed="573896453" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:42Z" duration="0.002849" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1015" name="PlateRotatesOnTheRetainingBoltWithoutMovingEitherDrainOrTheCamera" fullname="BengkelAlatBerat.Tests.PC200Stage3PlayTests.PlateRotatesOnTheRetainingBoltWithoutMovingEitherDrainOrTheCamera" methodname="PlateRotatesOnTheRetainingBoltWithoutMovingEitherDrainOrTheCamera" classname="BengkelAlatBerat.Tests.PC200Stage3PlayTests" runstate="Runnable" seed="1922275900" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:42Z" duration="0.002680" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1019" name="RealInputSystemKeysSelectEveryStationAndToggleInPlace" fullname="BengkelAlatBerat.Tests.PC200Stage3PlayTests.RealInputSystemKeysSelectEveryStationAndToggleInPlace" methodname="RealInputSystemKeysSelectEveryStationAndToggleInPlace" classname="BengkelAlatBerat.Tests.PC200Stage3PlayTests" runstate="Runnable" seed="1758150730" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:42Z" duration="0.018002" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1020" name="SavedStage3SceneRespondsToKeyboardOnTheImportedUnit" fullname="BengkelAlatBerat.Tests.PC200Stage3PlayTests.SavedStage3SceneRespondsToKeyboardOnTheImportedUnit" methodname="SavedStage3SceneRespondsToKeyboardOnTheImportedUnit" classname="BengkelAlatBerat.Tests.PC200Stage3PlayTests" runstate="Runnable" seed="255955178" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:42Z" duration="0.047802" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1012" name="ServiceStationsApproachTheNamedPairsFromBelowAndOperatorRight" fullname="BengkelAlatBerat.Tests.PC200Stage3PlayTests.ServiceStationsApproachTheNamedPairsFromBelowAndOperatorRight" methodname="ServiceStationsApproachTheNamedPairsFromBelowAndOperatorRight" classname="BengkelAlatBerat.Tests.PC200Stage3PlayTests" runstate="Runnable" seed="1760244308" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:42Z" duration="0.004953" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1014" name="TopActionParksOnlyTheCapClearOfTheBoreAndReplacesItExactly" fullname="BengkelAlatBerat.Tests.PC200Stage3PlayTests.TopActionParksOnlyTheCapClearOfTheBoreAndReplacesItExactly" methodname="TopActionParksOnlyTheCapClearOfTheBoreAndReplacesItExactly" classname="BengkelAlatBerat.Tests.PC200Stage3PlayTests" runstate="Runnable" seed="1988374200" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:42Z" duration="0.002532" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1021" name="PC200Stage4PlayTests" fullname="BengkelAlatBerat.Tests.PC200Stage4PlayTests" classname="BengkelAlatBerat.Tests.PC200Stage4PlayTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:42Z" duration="0.088739" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1022" name="RotatedUnitOpensOnItsLongitudinalHingeAndParksOnlyItsEnginePlug" fullname="BengkelAlatBerat.Tests.PC200Stage4PlayTests.RotatedUnitOpensOnItsLongitudinalHingeAndParksOnlyItsEnginePlug" methodname="RotatedUnitOpensOnItsLongitudinalHingeAndParksOnlyItsEnginePlug" classname="BengkelAlatBerat.Tests.PC200Stage4PlayTests" runstate="Runnable" seed="1774639946" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:42Z" duration="0.017399" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1024" name="SavedStage4SceneRespondsToRealKeysOnItsImportedMachine" fullname="BengkelAlatBerat.Tests.PC200Stage4PlayTests.SavedStage4SceneRespondsToRealKeysOnItsImportedMachine" methodname="SavedStage4SceneRespondsToRealKeysOnItsImportedMachine" classname="BengkelAlatBerat.Tests.PC200Stage4PlayTests" runstate="Runnable" seed="763550830" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:42Z" duration="0.044585" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1023" name="SavedStudioHasIndonesianPointerControlsForTheEnginePlug" fullname="BengkelAlatBerat.Tests.PC200Stage4PlayTests.SavedStudioHasIndonesianPointerControlsForTheEnginePlug" methodname="SavedStudioHasIndonesianPointerControlsForTheEnginePlug" classname="BengkelAlatBerat.Tests.PC200Stage4PlayTests" runstate="Runnable" seed="1051814700" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:42Z" duration="0.025184" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1025" name="SceneSmokeTests" fullname="BengkelAlatBerat.Tests.SceneSmokeTests" classname="BengkelAlatBerat.Tests.SceneSmokeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:43Z" duration="0.538165" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1026" name="Workshop_Scene_Wiring_End_To_End" fullname="BengkelAlatBerat.Tests.SceneSmokeTests.Workshop_Scene_Wiring_End_To_End" methodname="Workshop_Scene_Wiring_End_To_End" classname="BengkelAlatBerat.Tests.SceneSmokeTests" runstate="Runnable" seed="24047351" result="Passed" start-time="2026-12-01 12:45:42Z" end-time="2026-12-01 12:45:43Z" duration="0.537089" asserts="0">
               <properties>
                 <property name="_JOINTYPE" value="UnityCombinatorial" />
                 <property name="retryIteration" value="0" />

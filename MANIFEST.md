@@ -1,7 +1,7 @@
 # MANIFEST
 
 - File: **226**
-- Ukuran total: **21.49 MB**
+- Ukuran total: **21.53 MB**
 
 ## Yang sengaja TIDAK disertakan
 
@@ -218,7 +218,7 @@
 | `ProjectSettings/UnityConnectSettings.asset` | 1,063 |
 | `ProjectSettings/VFXManager.asset` | 525 |
 | `ProjectSettings/VersionControlSettings.asset` | 172 |
-| `README.md` | 11,932 |
+| `README.md` | 15,673 |
 | `Tools/core-selftest/CoreSelftest.csproj` | 1,217 |
 | `Tools/core-selftest/Program.cs` | 8,855 |
 | `Tools/geometry-verify/README.md` | 2,874 |
@@ -245,7 +245,7 @@
 | `docs/pc200-10m0/kompartemen/radiator.png` | 1,144,326 |
 | `docs/pc200-10m0/kompartemen/verifikasi-kompartemen.json` | 1,069 |
 | `docs/pc200-10m0/verifikasi.json` | 4,029 |
-| `docs/test-results/editmode-results.xml` | 8,409 |
-| `docs/test-results/playmode-results.xml` | 3,354 |
+| `docs/test-results/editmode-results.xml` | 25,087 |
+| `docs/test-results/playmode-results.xml` | 19,616 |
 | `docs/v12-geometry.png` | 131,585 |
 | `docs/v12-side-view.png` | 83,848 |
