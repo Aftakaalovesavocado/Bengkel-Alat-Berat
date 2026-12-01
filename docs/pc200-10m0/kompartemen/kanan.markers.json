@@ -1,0 +1,26 @@
+{
+  "R01_MainFuelFilter": [
+    0.281454,
+    0.281609
+  ],
+  "R02_PreFuelFilter": [
+    0.250547,
+    0.740718
+  ],
+  "R03_EngineOilFilter": [
+    0.656732,
+    0.581881
+  ],
+  "R04_AdditionalFuelFilter": [
+    0.826917,
+    0.727725
+  ],
+  "R05_WaterSeparator": [
+    0.17122,
+    0.413718
+  ],
+  "R06_EngineHydraulicPump": [
+    0.457758,
+    0.557533
+  ]
+}

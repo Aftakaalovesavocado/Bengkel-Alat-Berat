@@ -3,6 +3,10 @@
 Edugame simulasi perawatan **Komatsu PC200-10M0** (first-person) untuk calon media ajar instruktur bengkel.
 GDD Tahap 1: [`docs/GDD_Tahap1.md`](docs/GDD_Tahap1.md).
 
+## Aset PC200-10M0 skala 1:1 — scene inspeksi
+
+Buka `Assets/_Project/Scenes/PC200-10M0_Inspeksi.unity` lalu **Play**: seret kiri untuk mengorbit, roda mouse untuk zoom, `F` untuk kembali. Prefab siap pakai: `Assets/_Project/Art/PC200-10M0/PC200-10M0.prefab`. Dimensi terverifikasi pada pose angkut, referensi per konfigurasi, GLB portabel, pratinjau dan hasil ukur ada di [dokumen aset](docs/pc200-10m0/README.md). Scene `Workshop` tetap memakai blockout v12 agar SOP dan titik interaksi tidak berubah.
+
 ## Bukti verifikasi geometri
 
 Kiri-atas: diagram spec OMM sebagai pembanding. Kiri-bawah: model v12 diproyeksikan dari
@@ -33,6 +37,18 @@ tidak ada bagian yang menembus tanah atau melampaui batas unit:
 | M3.6 | **Realisme geometri (v12)**: skala 1:1, boom gooseneck, undercarriage dari spec, bucket parametrik | ✅ 413 objek |
 | M4 | Update isi 4 SOP dari OMM resmi | 🟨 berikutnya |
 | M5 | Polish / swap low-poly, tekstur, feedback part | ⬜ |
+
+## Yang sudah terbit dan yang belum
+
+Repo ini terbit bertahap, dan potongan saat ini memuat **scene Kompartemen & Inspeksi** beserta
+aset yang benar-benar direferensikannya: prefab `PC200-10M0`, FBX hasil ekspor, 27 material URP,
+skrip orbit, uji `PC200ReplicaTests` / `PC200InspectionOrbitTests`, dan `docs/pc200-10m0/` untuk
+kedua tampak itu.
+
+Belum terbit: scene `PC200-10M0_Tahap3`, `PC200-10M0_Tahap4`, `PC200-10M0_Lengkap`, isi
+`docs/pc200-10m0/tahap3/`, `tahap4/`, `unit-lengkap/`, dan generator Editor untuk tahap-tahap itu.
+Rujukan ke bagian yang belum terbit sengaja dibiarkan apa adanya, bukan dihapus, supaya dokumen
+tidak terlihat lebih lengkap dari isi repo.
 
 ## Cara menjalankan pertama kali
 

@@ -1,7 +1,7 @@
 {
  "package": "BengkelAlatBerat",
- "file_count": 137,
- "total_bytes": 3286116,
+ "file_count": 226,
+ "total_bytes": 22534336,
  "files": [
   {
    "path": ".gitattributes",
@@ -99,6 +99,316 @@
    "sha256": "341b368a9a9b1f1851fc6ee11ca33e699a1a640aeb271d1ee6cc571b2ee45b81"
   },
   {
+   "path": "Assets/_Project/Art/PC200-10M0.meta",
+   "bytes": 172,
+   "sha256": "aa112f6e23ddb210cdce12c299454bbc42e1e524812aad4a288211c390ed1452"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials.meta",
+   "bytes": 172,
+   "sha256": "f75bed34363483a0d3e293893e5a00ece17be18a82f540e7968987a8eb411066"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Amber.mat",
+   "bytes": 3834,
+   "sha256": "6dcae5162dd1da2824a3287568f7d0f45f2c617829a668704708935b9bf854ef"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Amber.mat.meta",
+   "bytes": 188,
+   "sha256": "c88f4a859e750eb3fd9b8916cc3c9500632d1100904d9008cbc273ea73ac3d9c"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/CastAl.mat",
+   "bytes": 3839,
+   "sha256": "f1fe9226f9e4dd1bca0c62e5c370a75095ebfa17e8411cbe83bc1c937be326d5"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/CastAl.mat.meta",
+   "bytes": 188,
+   "sha256": "cff0cfbf5d4adf256b59c53404e9d262fe0791e43a799ea69653e033a2651915"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Chrome.mat",
+   "bytes": 3831,
+   "sha256": "56cdc36108e61577f22cc4531a61fd463c1efc6b09ff8f9d5d2c027422f84625"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Chrome.mat.meta",
+   "bytes": 188,
+   "sha256": "89eb4ee78093dd41e18d40a7dd91ef5c6af0146e062bd6087bc0686eaac133c6"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Deep.mat",
+   "bytes": 3832,
+   "sha256": "3c3b0d2be85496f3bae1aa8a2e03c95b9ae0ea5a3f0cd90e21b7f17b02833aa8"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Deep.mat.meta",
+   "bytes": 188,
+   "sha256": "f1a22f903fe811a56d25075b7f09c158a8e4d5e6e89c1c979e374cbea3349234"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Enamel.mat",
+   "bytes": 3831,
+   "sha256": "4288ba649ee8a9bf8741b59daa920d6973e1005570f75fc20f52b0870572af3c"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Enamel.mat.meta",
+   "bytes": 188,
+   "sha256": "21b72f2b378df338c9c959d2fc63df2f6518d96de00755622801adc678a96237"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/FloatRed.mat",
+   "bytes": 3833,
+   "sha256": "80f4acd41ecc7fb8efe8df883b13fc4201694c2ddb6eb8243479b6f40d21d357"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/FloatRed.mat.meta",
+   "bytes": 188,
+   "sha256": "22371e2c86ef88e0b9c12de334c90a8c99139215fc9cb526cd5dbfbef99c709a"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/FuelAmber.mat",
+   "bytes": 3839,
+   "sha256": "65593ad70a5c541b6ed7f6cbcd6e2447db9448d926b7124323c3286577dc3457"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/FuelAmber.mat.meta",
+   "bytes": 188,
+   "sha256": "0b9424a0bba6b85bdc86faf96cab9cb1494d15d3fdc3c8bce0fd65bf19674e89"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/FuelSightGlass.mat",
+   "bytes": 3939,
+   "sha256": "c5f0b5a09e064728da6df716f8905cdc203a135975503284d4a3ea9a4620f9e3"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/FuelSightGlass.mat.meta",
+   "bytes": 188,
+   "sha256": "7135ed7767cd7cd14a2c162218e024d8d0e88a2082ef89ee56ec274babbb925e"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Gasket.mat",
+   "bytes": 3843,
+   "sha256": "05edf4e08220d2e39822c2ce117dc8bf957b1708488c413212126fb08fff90eb"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Gasket.mat.meta",
+   "bytes": 188,
+   "sha256": "cca7b98fb7fafdc26e9a2f299bb8ebf9e54021d0557bb9dd7bbe0c03481bedac"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Glass.mat",
+   "bytes": 3917,
+   "sha256": "b85c68dc03ca2ede50c381c79d1adf10b369705a172ce67697780eca2683cf7c"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Glass.mat.meta",
+   "bytes": 188,
+   "sha256": "3d3cfaffdb72d9a5c24adc504f933df95e1e85d9747eaae67ad3edccfc0124eb"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Graphite.mat",
+   "bytes": 3844,
+   "sha256": "f9a6cc811a661a9a9f53d7091ade79357e66e1b9e0993f62fe90be24a7387b95"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Graphite.mat.meta",
+   "bytes": 188,
+   "sha256": "3de711e1a10e087c5bc06063bdabe586caa22c6cc728ffdf6b438a0dc10d4d34"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Iron.mat",
+   "bytes": 3832,
+   "sha256": "d7a0bad76b72ca9a8890000565c6c1b0d1ce8385b41ccb7ed21fd2a0283c5e61"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Iron.mat.meta",
+   "bytes": 188,
+   "sha256": "d3f921e48029f34b9671f148f3cbfcc46748280b69ce69d07a207642b281a607"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Ivory.mat",
+   "bytes": 3835,
+   "sha256": "f02391449b621b7eae6ac47d2533604ec7527c460e032ce6b6ef9d2cb820d46b"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Ivory.mat.meta",
+   "bytes": 188,
+   "sha256": "a50e9f0f4084f0da4d8aa6b95a47a7fb4c0dd64dd9b58f48adb908e2568f666c"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Lamp.mat",
+   "bytes": 3833,
+   "sha256": "b709a934785bf209a83782319a5a02ddf122d1884d3bddb1c53e77128db1aaf0"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Lamp.mat.meta",
+   "bytes": 188,
+   "sha256": "03736447f24f957bc24ee83f8e270fb87ebb91339e4a73012f5c02269a83320a"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Lip.mat",
+   "bytes": 3805,
+   "sha256": "2b1aec13a17ff3213d18bccfb774da366d6ff39fedcb3d44ca528cc75335a2d5"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Lip.mat.meta",
+   "bytes": 188,
+   "sha256": "dcab0f03b444860a25d163fd66934cdc0335bcb259ef9efb03bd2752c31acd2c"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Navy.mat",
+   "bytes": 3833,
+   "sha256": "7e52034dd2b16b116f33c55cc9d8a4cd9fdbe668624a8c2aafa7eeb00976c5d4"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Navy.mat.meta",
+   "bytes": 188,
+   "sha256": "f9bd587c7ef7981f1a9df4d4b13fd4ee806adaae667b0a4da61cb78da515a67a"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Ochre.mat",
+   "bytes": 3838,
+   "sha256": "8edc9f41a42ea4ad4a4b3221c6fb413a2fd0f802438aaf865ecbca1851740318"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Ochre.mat.meta",
+   "bytes": 188,
+   "sha256": "0fed75e906e2f27b26e705510f6ba34b93c552efb212530c7e7a3e09f4835ccf"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Red.mat",
+   "bytes": 3832,
+   "sha256": "b902f64fa8676e83e316b9882d6a57f2597301ed4e9730a821bbe43a7013281b"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Red.mat.meta",
+   "bytes": 188,
+   "sha256": "c908e12b8c4f9a8abfcf724f380fb6e2df6a56a756917c29f9fac39338dba9a1"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/RubberHose.mat",
+   "bytes": 3845,
+   "sha256": "655beea28b8fde878b215ea8701324908d505199108d9570814f6109039a7fd8"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/RubberHose.mat.meta",
+   "bytes": 188,
+   "sha256": "fc7e595d352a7822aa5edc808c1ba81d8133f3be2347beef4070b6f59502d003"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Satin.mat",
+   "bytes": 3833,
+   "sha256": "8650c08236fc12e73c0869adce4729d108721810362f941116a273380c422387"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Satin.mat.meta",
+   "bytes": 188,
+   "sha256": "502fb01f6f4d855bddb0ae3ec97d4dba1fcf562f25ee749dd83671ad3c77ab1b"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/SealPaper.mat",
+   "bytes": 3835,
+   "sha256": "663295650e7bba494071286a573c5c8ca9e3847c9f6c8e4261a9fd074ead0698"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/SealPaper.mat.meta",
+   "bytes": 188,
+   "sha256": "fb23af84575a1e7f5ad435c6cf32fdbe515802ca550aa54abec7707945d2173e"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Seat.mat",
+   "bytes": 3840,
+   "sha256": "b7aaeca37dd8ba6f9792348c98944355dafac6f2ae4fa9acf2f77792acf80f41"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Seat.mat.meta",
+   "bytes": 188,
+   "sha256": "b4a124db0155abcb89ff51be1f5aa458e25d724ed375bbcaf2aa01a273930f62"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Shoe.mat",
+   "bytes": 3830,
+   "sha256": "5265d9f327930bb9fdd3950c31ba0d603fc56683f623bf07196a4e0cd4dac2ad"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Shoe.mat.meta",
+   "bytes": 188,
+   "sha256": "fa4825eb4b7d326fb8e473220644d6ff4a6bfc63b69bb6f92db34fb4c8c8d6f0"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/SpinBlack.mat",
+   "bytes": 3838,
+   "sha256": "cfae880ae0021d88853cdd317fb10da009e4c4ab3d96e55de2a948fdb7353167"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/SpinBlack.mat.meta",
+   "bytes": 188,
+   "sha256": "c44ef467a495557717828f24e15e9a63bd7cc0fd62957cef249adfcc9cc10deb"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/StudioFloor.mat",
+   "bytes": 3802,
+   "sha256": "7fa03cf0f3894f309872b8686a4336d2a294b011637e6ef865221eef3e208f23"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/StudioFloor.mat.meta",
+   "bytes": 188,
+   "sha256": "926a02b536050c649d5f33d8febb36d0ecd53c7b25f4e5af4fa11cfbbd37ea36"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/WarmZinc.mat",
+   "bytes": 3830,
+   "sha256": "c09ada374a9cb49c0a496b49b447881f70afad5f6e122be079b85af78f1e9062"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/WarmZinc.mat.meta",
+   "bytes": 188,
+   "sha256": "c482bb5a6a69b37376d53d48c52c9bf7795c0af382645d5849150b113f24591e"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Wear.mat",
+   "bytes": 3830,
+   "sha256": "73c45143fde0639612ffcd124008c93c3aa8798d208b543d65073b3b397d65cf"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Materials/Wear.mat.meta",
+   "bytes": 188,
+   "sha256": "cfe7d3d371f71cc07c795809f14824dbbde3f4f1ddad3f92787a47fb8ccbc0db"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/PC200-10M0.prefab",
+   "bytes": 3629,
+   "sha256": "7bfc48dfd5a994c508eba6597ef90e9a39ffc43f9e9eba551144ee9ed3001456"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/PC200-10M0.prefab.meta",
+   "bytes": 154,
+   "sha256": "b0d16cce4d07ec81f22f8f212c347734f3c794879d59c7ddf2b7c823cabaf51e"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/PC200-10M0_Geometry.fbx",
+   "bytes": 2583020,
+   "sha256": "49d5e7ca10808eaa8003eda27f325891bb545233232e6c55718d6633f9476fc3"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/PC200-10M0_Geometry.fbx.meta",
+   "bytes": 7596,
+   "sha256": "8b7597b197f5cfc327f768e8ee4d918930aa96d5fd29c8e42c33be671d97df52"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/PaintPalette.json",
+   "bytes": 2672,
+   "sha256": "c6dfe10473c3f25d9d8077f18f8c8814ac9b784554d771a5477fcc759a1cbebe"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/PaintPalette.json.meta",
+   "bytes": 158,
+   "sha256": "40e0e76cdb889aad21ee38465ec4099d6c2f870137fffedb3fcd730b4c25f99f"
+  },
+  {
    "path": "Assets/_Project/Data.meta",
    "bytes": 172,
    "sha256": "843567eff5405b1ddd4b6bd2685297cf55f2a4ee33b0133dbbdc57a37930ab9e"
@@ -144,6 +454,26 @@
    "sha256": "c7fb0009e14bfe3a5f569b27ebb73115bbb16563a24127796a982c3cc2116643"
   },
   {
+   "path": "Assets/_Project/Scenes/PC200-10M0_Inspeksi.unity",
+   "bytes": 43972,
+   "sha256": "74b092712bb8d543f9dd75711c9c8ac8a3ef0295ce9f67e27888cfb3f673a2ff"
+  },
+  {
+   "path": "Assets/_Project/Scenes/PC200-10M0_Inspeksi.unity.meta",
+   "bytes": 155,
+   "sha256": "9837056ae874870ab26e8375c4ae1657d4097b35a7184efea6032799820682bf"
+  },
+  {
+   "path": "Assets/_Project/Scenes/PC200-10M0_Kompartemen.unity",
+   "bytes": 44539,
+   "sha256": "a281af7b570bd00cd6e3e7030eaeee38ceaac747db13b10c1d32dc13f95cfc91"
+  },
+  {
+   "path": "Assets/_Project/Scenes/PC200-10M0_Kompartemen.unity.meta",
+   "bytes": 155,
+   "sha256": "5c5fd4b7a86463160de958803d687303ecfa0d62aca230d3d6a54b76955e962c"
+  },
+  {
    "path": "Assets/_Project/Scenes/Workshop.unity",
    "bytes": 2685941,
    "sha256": "16cf2c971c6f6fb62ca8898bb36f2b082cf2f762bb901df12e6ec72f7a7df18a"
@@ -157,6 +487,21 @@
    "path": "Assets/_Project/Scripts.meta",
    "bytes": 172,
    "sha256": "60d49171af839b22440998142eaf5946a28d67d99bfd8ff3c24fc362ff4f302f"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Art.meta",
+   "bytes": 172,
+   "sha256": "1cdd311d6e52e05d588a9b7414c5b357081c998f3890efe0d20fa2b915415618"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Art/PC200InspectionOrbit.cs",
+   "bytes": 8064,
+   "sha256": "8d51b3e20a3e1c37186958c4843f995cd222def05e6f00cc48a7adb8e1b370d0"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Art/PC200InspectionOrbit.cs.meta",
+   "bytes": 59,
+   "sha256": "112a9330b6b9e9df039469ee03c795b1fef8cc3590028c3596cf70971023558f"
   },
   {
    "path": "Assets/_Project/Scripts/BengkelAlatBerat.Runtime.asmdef",
@@ -449,6 +794,16 @@
    "sha256": "9cf03766860661079ab93369364cfdb6aea12019d7df536bd66905173bb4ffef"
   },
   {
+   "path": "Assets/_Project/Tests/EditMode/PC200ReplicaTests.cs",
+   "bytes": 5941,
+   "sha256": "627ba6e33a1cea5831d3379c46002488391be130fc492f7d9703378bcafeb244"
+  },
+  {
+   "path": "Assets/_Project/Tests/EditMode/PC200ReplicaTests.cs.meta",
+   "bytes": 59,
+   "sha256": "038d8916fd16b8ae6f40acbe975ef6e4ff5c3233e1f9e449aaa58a96b0e2c739"
+  },
+  {
    "path": "Assets/_Project/Tests/EditMode/TaskEngineTests.cs",
    "bytes": 5522,
    "sha256": "f9e756546c89fea779a004652f2a11a5bfcf35b46b36561dfb992395b0b8fff5"
@@ -472,6 +827,16 @@
    "path": "Assets/_Project/Tests/PlayMode/BengkelAlatBerat.Tests.PlayMode.asmdef.meta",
    "bytes": 166,
    "sha256": "2adb7d33e55a02feb2a2df468e35601c57ffb9912638201f8e6d492ecdcd5ed7"
+  },
+  {
+   "path": "Assets/_Project/Tests/PlayMode/PC200InspectionOrbitTests.cs",
+   "bytes": 7341,
+   "sha256": "9cb7570b230ddfe734fb35927a034601c9bab0cb8de75d3a03e98be295a73f10"
+  },
+  {
+   "path": "Assets/_Project/Tests/PlayMode/PC200InspectionOrbitTests.cs.meta",
+   "bytes": 59,
+   "sha256": "f61ec20d0c887af711a98f936b3a4b4deacb77f4b93948f1e11089923eb642e5"
   },
   {
    "path": "Assets/_Project/Tests/PlayMode/SceneSmokeTests.cs",
@@ -615,8 +980,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 10752,
-   "sha256": "eecb8273cbca6a678ae3c12002f7b37c9c8b31f1da2bc1bb513d552dc61bec0f"
+   "bytes": 11932,
+   "sha256": "8763a9b61be94165153655706bdc7a949da4a2a5b31d97e2a897968cc8204583"
   },
   {
    "path": "Tools/core-selftest/CoreSelftest.csproj",
@@ -660,13 +1025,93 @@
   },
   {
    "path": "docs/CHANGELOG.md",
-   "bytes": 5791,
-   "sha256": "cbc26999710c7f3311169b00ac2553573a8e4674b860039522c821599a6c0dd6"
+   "bytes": 5944,
+   "sha256": "76f76cea809db41f6e9131aa07b57482cc11fce4ad3804db2d6e61db39ba7210"
   },
   {
    "path": "docs/GDD_Tahap1.md",
    "bytes": 12106,
    "sha256": "c9b4f62abc84c1b964b64c38346244fb466c1a8054342107fbba8ef92b6039dc"
+  },
+  {
+   "path": "docs/pc200-10m0/PC200-10M0-belakang-kanan.png",
+   "bytes": 1051669,
+   "sha256": "14233d0b0619b6297d2db03e6b4c6cd4800ea74970713330c481a43db61e2bee"
+  },
+  {
+   "path": "docs/pc200-10m0/PC200-10M0-perspektif.png",
+   "bytes": 1559801,
+   "sha256": "f93952557b0681f4dd08e4a624808035a8bfb023366915c475f73ca91f2174d0"
+  },
+  {
+   "path": "docs/pc200-10m0/PC200-10M0-tampak-kiri.png",
+   "bytes": 1114355,
+   "sha256": "3633531fccfeb023820423aeee2a8ce45cd5372a4dbb5919555fd2449f536680"
+  },
+  {
+   "path": "docs/pc200-10m0/PC200-10M0.glb",
+   "bytes": 4205948,
+   "sha256": "36b97d0e1d3d761e1136ba3e271ac2497664e5f1ebdc984104b22857f9b7ef55"
+  },
+  {
+   "path": "docs/pc200-10m0/PC200-10M0_ServisTerbuka.glb",
+   "bytes": 4206112,
+   "sha256": "ea8cb12ba399ae2436aa6c91da41c095b2f6009f18badd6a04d7a720f91fad03"
+  },
+  {
+   "path": "docs/pc200-10m0/README.md",
+   "bytes": 5194,
+   "sha256": "f92815d763c38a60511df72cc8f49210cc76fcb4548cacbc0ce9310689755111"
+  },
+  {
+   "path": "docs/pc200-10m0/kompartemen/PC200-10M0-kompartemen.png",
+   "bytes": 709379,
+   "sha256": "df20fa34c41c05da8732ce9f580378944e29d7388d7e563fb513542da1652d8c"
+  },
+  {
+   "path": "docs/pc200-10m0/kompartemen/README.md",
+   "bytes": 2817,
+   "sha256": "a5eb04a92e8c7848d37dfe115eaa21b3b976e43c4a985ca2ce252f7c59ef5f60"
+  },
+  {
+   "path": "docs/pc200-10m0/kompartemen/air-filter.markers.json",
+   "bytes": 55,
+   "sha256": "d544be2d7520531833e1b5cd7e65e92d988ccae4cfcd77e04dc66f88fc310d56"
+  },
+  {
+   "path": "docs/pc200-10m0/kompartemen/air-filter.png",
+   "bytes": 863438,
+   "sha256": "ed60a701e13b791a0ad59a0666c6883dc12da659179abd11146d90670f48144d"
+  },
+  {
+   "path": "docs/pc200-10m0/kompartemen/kanan.markers.json",
+   "bytes": 361,
+   "sha256": "e37e2765a452e6a53c9f4a1b1d31101e585a9647c1bc2fffe7545292b3f7d8eb"
+  },
+  {
+   "path": "docs/pc200-10m0/kompartemen/kanan.png",
+   "bytes": 1561442,
+   "sha256": "6cceaf4f515c36aabca0021da32e8e82f3667cc84b161cb66b77485647ae1781"
+  },
+  {
+   "path": "docs/pc200-10m0/kompartemen/radiator.markers.json",
+   "bytes": 54,
+   "sha256": "e713e7a9057cf5d3dafe50c8b71fae49fd9ceaf290c2ebb3a02b7c2c771d1736"
+  },
+  {
+   "path": "docs/pc200-10m0/kompartemen/radiator.png",
+   "bytes": 1144326,
+   "sha256": "c57ef5a6956dfa097aa9a79d72b946415b3eba71757e6bfcbabbf202ee6299d9"
+  },
+  {
+   "path": "docs/pc200-10m0/kompartemen/verifikasi-kompartemen.json",
+   "bytes": 1069,
+   "sha256": "d46b161adcabba7b30bad95c989e3159d07bfba7b1d3bfe2fb43b152d437c2a1"
+  },
+  {
+   "path": "docs/pc200-10m0/verifikasi.json",
+   "bytes": 4029,
+   "sha256": "effc52450248a1edfffb10ebba73621c9b170ccbdd67be696da5925c3bf39ca9"
   },
   {
    "path": "docs/test-results/editmode-results.xml",

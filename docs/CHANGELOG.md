@@ -6,6 +6,8 @@ sehingga evolusi teknis dicatat di sini.
 
 | Tanggal | Ringkasan |
 |---|---|
+| 2026-11-26 | docs: masukkan GDD Tahap 1 ke repo |
+| 2026-11-26 | build: BUILD_SHARE.py + perbaikan .gitignore/.gitattributes yang merusak clone baru |
 | 2026-09-10 | docs: gambar verifikasi geometri v12 (perbandingan diagram OMM vs model + side view) |
 | 2026-09-10 | tools: arsipkan skrip verifikasi geometri ke repo (jangan andalkan %TEMP% yang kena cleanup) + README cara pakai & jebakan |
 | 2026-09-10 | docs: README v12 — tabel geometri dari spec OMM, prosedur verifikasi, jebakan yang pernah terjadi |

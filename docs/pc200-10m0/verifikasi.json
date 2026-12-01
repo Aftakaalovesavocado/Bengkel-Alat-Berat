@@ -1,0 +1,143 @@
+{
+  "unit": "Komatsu PC200-10M0",
+  "configuration": "PEN01607-00 / transport / 600 mm shoes / GP 0.80 nominal",
+  "method": "Actual world-space vertices of the visible imported Unity prefab or the named rigid pivot centres. Bounds exclude the inspection floor and ruler. Not an as-built uncertainty estimate.",
+  "unity": "6000.3.22f1",
+  "edit_mode": {
+    "passed": 17,
+    "failed": 0,
+    "cases": [
+      "AttachmentIsNestedAtRealPinsNotMeshCentres",
+      "EveryRendererUsesPersistentUrpMaterials",
+      "InspectionSceneHasAnOrbitCameraBoundToReplica",
+      "RunningGearUsesOMMDatums",
+      "TransportEnvelopeUsesActualMeshVerticesInMetres",
+      "FuelBayHasSixStationaryPhotoOrderedParts",
+      "OpenServiceSceneAlreadyShowsRightBayWithoutPlay",
+      "RadiatorAndAirFilterAreInSeparateLeftBays",
+      "Jalur_Benar_End_To_End_MainFilter",
+      "Jalur_Benar_End_To_End_OilFilter",
+      "Jalur_Benar_End_To_End_PreFilter",
+      "Lepas_Filter_Sebelum_Mesin_Mati_Ditolak_Dan_Mengarahkan",
+      "Part_Decoy_Ditolak_Part_Benar_Diterima",
+      "Semua_TargetName_SOP_Ada_Di_Daftar_Kontrak_Scene",
+      "Setelah_Ditolak_Jalur_Benar_Tetap_Bisa_Dilanjutkan",
+      "Setiap_SelectPart_Punya_Decoy_Yang_Juga_Objek_Nyata",
+      "StepId_Unik_Dan_Berprefiks_Konsisten"
+    ]
+  },
+  "play_mode": {
+    "passed": 4,
+    "failed": 0,
+    "cases": [
+      "OrbitAndZoomChangeOnlyTheCameraAndResetReturnsHome",
+      "PortraitResizePreservesTheServicePhotoWidthWithoutMouseInput",
+      "ReloadingAnOpenDisplayKeepsTheClosedPoseForEveryView",
+      "Workshop_Scene_Wiring_End_To_End"
+    ]
+  },
+  "measurements_metres": {
+    "boom_pin_to_pin": {
+      "unity_m": 5.699999,
+      "target_m": 5.7,
+      "test_tolerance_m": 0.002
+    },
+    "arm_pin_to_pin": {
+      "unity_m": 2.924999,
+      "target_m": 2.925,
+      "test_tolerance_m": 0.002
+    },
+    "bucket_width_with_cutters": {
+      "unity_m": 1.185,
+      "target_m": 1.185,
+      "test_tolerance_m": 0.0005
+    },
+    "cab_roof_height": {
+      "unity_m": 3.045,
+      "target_m": 3.045,
+      "test_tolerance_m": 0.002
+    },
+    "boom_crown_height": {
+      "unity_m": 3.045,
+      "target_m": 3.045,
+      "test_tolerance_m": 0.002
+    },
+    "tail_swing_radius": {
+      "unity_m": 2.835,
+      "target_m": 2.835,
+      "test_tolerance_m": 0.002
+    },
+    "shoe_width_L": {
+      "unity_m": 0.6,
+      "target_m": 0.6,
+      "test_tolerance_m": 0.002
+    },
+    "track_length_L": {
+      "unity_m": 4.07,
+      "target_m": 4.07,
+      "test_tolerance_m": 0.002
+    },
+    "tumbler_centres_L": {
+      "unity_m": 3.275,
+      "target_m": 3.275,
+      "test_tolerance_m": 0.002
+    },
+    "ground_contact_L": {
+      "unity_m": 0.0,
+      "target_m": 0.0,
+      "test_tolerance_m": 0.001
+    },
+    "shoe_width_R": {
+      "unity_m": 0.6,
+      "target_m": 0.6,
+      "test_tolerance_m": 0.002
+    },
+    "track_length_R": {
+      "unity_m": 4.07,
+      "target_m": 4.07,
+      "test_tolerance_m": 0.002
+    },
+    "tumbler_centres_R": {
+      "unity_m": 3.275,
+      "target_m": 3.275,
+      "test_tolerance_m": 0.002
+    },
+    "ground_contact_R": {
+      "unity_m": 0.0,
+      "target_m": 0.0,
+      "test_tolerance_m": 0.001
+    },
+    "track_gauge": {
+      "unity_m": 2.1,
+      "target_m": 2.1,
+      "test_tolerance_m": 0.002
+    },
+    "centre_frame_clearance": {
+      "unity_m": 0.465,
+      "target_m": 0.465,
+      "test_tolerance_m": 0.002
+    },
+    "overall_length": {
+      "unity_m": 9.485,
+      "target_m": 9.485,
+      "test_tolerance_m": 0.002
+    },
+    "overall_width": {
+      "unity_m": 2.7,
+      "target_m": 2.7,
+      "test_tolerance_m": 0.002
+    },
+    "overall_height": {
+      "unity_m": 3.045,
+      "target_m": 3.045,
+      "test_tolerance_m": 0.002
+    }
+  },
+  "standalone_glb": {
+    "triangles": 123624,
+    "mesh_objects": 86,
+    "materials": 26,
+    "sha256": "36b97d0e1d3d761e1136ba3e271ac2497664e5f1ebdc984104b22857f9b7ef55"
+  },
+  "unity_fbx_sha256": "49d5e7ca10808eaa8003eda27f325891bb545233232e6c55718d6633f9476fc3"
+}

@@ -1,7 +1,7 @@
 # MANIFEST
 
-- File: **137**
-- Ukuran total: **3.13 MB**
+- File: **226**
+- Ukuran total: **21.49 MB**
 
 ## Yang sengaja TIDAK disertakan
 
@@ -14,7 +14,7 @@
 
 ## Catatan sanitasi
 
-- File teks yang diubah isinya: **3**
+- File teks yang diubah isinya: **0**
 - Penggantian: path home user -> `%USERPROFILE%`, root proyek -> `<PROJECT_ROOT>`,
   interpreter Python -> `python`, LocalLow -> `%LOCALAPPDATA%\\LocalLow`.
 - Hasil uji XML ikut disanitasi (path di dalam atribut `<test-run>`), isi hasil tidak diubah.
@@ -42,6 +42,68 @@
 | `Assets/_Project/Art/Decals/decal_komatsu.png.meta` | 2,652 |
 | `Assets/_Project/Art/Decals/decal_pc200.png` | 14,218 |
 | `Assets/_Project/Art/Decals/decal_pc200.png.meta` | 2,652 |
+| `Assets/_Project/Art/PC200-10M0.meta` | 172 |
+| `Assets/_Project/Art/PC200-10M0/Materials.meta` | 172 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Amber.mat` | 3,834 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Amber.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/CastAl.mat` | 3,839 |
+| `Assets/_Project/Art/PC200-10M0/Materials/CastAl.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Chrome.mat` | 3,831 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Chrome.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Deep.mat` | 3,832 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Deep.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Enamel.mat` | 3,831 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Enamel.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/FloatRed.mat` | 3,833 |
+| `Assets/_Project/Art/PC200-10M0/Materials/FloatRed.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/FuelAmber.mat` | 3,839 |
+| `Assets/_Project/Art/PC200-10M0/Materials/FuelAmber.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/FuelSightGlass.mat` | 3,939 |
+| `Assets/_Project/Art/PC200-10M0/Materials/FuelSightGlass.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Gasket.mat` | 3,843 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Gasket.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Glass.mat` | 3,917 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Glass.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Graphite.mat` | 3,844 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Graphite.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Iron.mat` | 3,832 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Iron.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Ivory.mat` | 3,835 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Ivory.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Lamp.mat` | 3,833 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Lamp.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Lip.mat` | 3,805 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Lip.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Navy.mat` | 3,833 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Navy.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Ochre.mat` | 3,838 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Ochre.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Red.mat` | 3,832 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Red.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/RubberHose.mat` | 3,845 |
+| `Assets/_Project/Art/PC200-10M0/Materials/RubberHose.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Satin.mat` | 3,833 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Satin.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/SealPaper.mat` | 3,835 |
+| `Assets/_Project/Art/PC200-10M0/Materials/SealPaper.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Seat.mat` | 3,840 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Seat.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Shoe.mat` | 3,830 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Shoe.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/SpinBlack.mat` | 3,838 |
+| `Assets/_Project/Art/PC200-10M0/Materials/SpinBlack.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/StudioFloor.mat` | 3,802 |
+| `Assets/_Project/Art/PC200-10M0/Materials/StudioFloor.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/WarmZinc.mat` | 3,830 |
+| `Assets/_Project/Art/PC200-10M0/Materials/WarmZinc.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Wear.mat` | 3,830 |
+| `Assets/_Project/Art/PC200-10M0/Materials/Wear.mat.meta` | 188 |
+| `Assets/_Project/Art/PC200-10M0/PC200-10M0.prefab` | 3,629 |
+| `Assets/_Project/Art/PC200-10M0/PC200-10M0.prefab.meta` | 154 |
+| `Assets/_Project/Art/PC200-10M0/PC200-10M0_Geometry.fbx` | 2,583,020 |
+| `Assets/_Project/Art/PC200-10M0/PC200-10M0_Geometry.fbx.meta` | 7,596 |
+| `Assets/_Project/Art/PC200-10M0/PaintPalette.json` | 2,672 |
+| `Assets/_Project/Art/PC200-10M0/PaintPalette.json.meta` | 158 |
 | `Assets/_Project/Data.meta` | 172 |
 | `Assets/_Project/Data/Tasks.meta` | 172 |
 | `Assets/_Project/Data/Tasks/TaskDef_FuelPreFilter.asset` | 3,096 |
@@ -51,9 +113,16 @@
 | `Assets/_Project/Data/Tasks/TaskDef_OilFilter.asset` | 3,814 |
 | `Assets/_Project/Data/Tasks/TaskDef_OilFilter.asset.meta` | 189 |
 | `Assets/_Project/Scenes.meta` | 172 |
+| `Assets/_Project/Scenes/PC200-10M0_Inspeksi.unity` | 43,972 |
+| `Assets/_Project/Scenes/PC200-10M0_Inspeksi.unity.meta` | 155 |
+| `Assets/_Project/Scenes/PC200-10M0_Kompartemen.unity` | 44,539 |
+| `Assets/_Project/Scenes/PC200-10M0_Kompartemen.unity.meta` | 155 |
 | `Assets/_Project/Scenes/Workshop.unity` | 2,685,941 |
 | `Assets/_Project/Scenes/Workshop.unity.meta` | 155 |
 | `Assets/_Project/Scripts.meta` | 172 |
+| `Assets/_Project/Scripts/Art.meta` | 172 |
+| `Assets/_Project/Scripts/Art/PC200InspectionOrbit.cs` | 8,064 |
+| `Assets/_Project/Scripts/Art/PC200InspectionOrbit.cs.meta` | 59 |
 | `Assets/_Project/Scripts/BengkelAlatBerat.Runtime.asmdef` | 224 |
 | `Assets/_Project/Scripts/BengkelAlatBerat.Runtime.asmdef.meta` | 166 |
 | `Assets/_Project/Scripts/Content.meta` | 172 |
@@ -112,11 +181,15 @@
 | `Assets/_Project/Tests/EditMode.meta` | 172 |
 | `Assets/_Project/Tests/EditMode/BengkelAlatBerat.Tests.EditMode.asmdef` | 326 |
 | `Assets/_Project/Tests/EditMode/BengkelAlatBerat.Tests.EditMode.asmdef.meta` | 166 |
+| `Assets/_Project/Tests/EditMode/PC200ReplicaTests.cs` | 5,941 |
+| `Assets/_Project/Tests/EditMode/PC200ReplicaTests.cs.meta` | 59 |
 | `Assets/_Project/Tests/EditMode/TaskEngineTests.cs` | 5,522 |
 | `Assets/_Project/Tests/EditMode/TaskEngineTests.cs.meta` | 59 |
 | `Assets/_Project/Tests/PlayMode.meta` | 172 |
 | `Assets/_Project/Tests/PlayMode/BengkelAlatBerat.Tests.PlayMode.asmdef` | 374 |
 | `Assets/_Project/Tests/PlayMode/BengkelAlatBerat.Tests.PlayMode.asmdef.meta` | 166 |
+| `Assets/_Project/Tests/PlayMode/PC200InspectionOrbitTests.cs` | 7,341 |
+| `Assets/_Project/Tests/PlayMode/PC200InspectionOrbitTests.cs.meta` | 59 |
 | `Assets/_Project/Tests/PlayMode/SceneSmokeTests.cs` | 3,188 |
 | `Assets/_Project/Tests/PlayMode/SceneSmokeTests.cs.meta` | 59 |
 | `Packages/manifest.json` | 390 |
@@ -145,7 +218,7 @@
 | `ProjectSettings/UnityConnectSettings.asset` | 1,063 |
 | `ProjectSettings/VFXManager.asset` | 525 |
 | `ProjectSettings/VersionControlSettings.asset` | 172 |
-| `README.md` | 10,752 |
+| `README.md` | 11,932 |
 | `Tools/core-selftest/CoreSelftest.csproj` | 1,217 |
 | `Tools/core-selftest/Program.cs` | 8,855 |
 | `Tools/geometry-verify/README.md` | 2,874 |
@@ -154,8 +227,24 @@
 | `Tools/geometry-verify/render_boom_zoom.py` | 4,627 |
 | `Tools/geometry-verify/render_ortho2.py` | 7,516 |
 | `Tools/geometry-verify/side_check.py` | 3,512 |
-| `docs/CHANGELOG.md` | 5,791 |
+| `docs/CHANGELOG.md` | 5,944 |
 | `docs/GDD_Tahap1.md` | 12,106 |
+| `docs/pc200-10m0/PC200-10M0-belakang-kanan.png` | 1,051,669 |
+| `docs/pc200-10m0/PC200-10M0-perspektif.png` | 1,559,801 |
+| `docs/pc200-10m0/PC200-10M0-tampak-kiri.png` | 1,114,355 |
+| `docs/pc200-10m0/PC200-10M0.glb` | 4,205,948 |
+| `docs/pc200-10m0/PC200-10M0_ServisTerbuka.glb` | 4,206,112 |
+| `docs/pc200-10m0/README.md` | 5,194 |
+| `docs/pc200-10m0/kompartemen/PC200-10M0-kompartemen.png` | 709,379 |
+| `docs/pc200-10m0/kompartemen/README.md` | 2,817 |
+| `docs/pc200-10m0/kompartemen/air-filter.markers.json` | 55 |
+| `docs/pc200-10m0/kompartemen/air-filter.png` | 863,438 |
+| `docs/pc200-10m0/kompartemen/kanan.markers.json` | 361 |
+| `docs/pc200-10m0/kompartemen/kanan.png` | 1,561,442 |
+| `docs/pc200-10m0/kompartemen/radiator.markers.json` | 54 |
+| `docs/pc200-10m0/kompartemen/radiator.png` | 1,144,326 |
+| `docs/pc200-10m0/kompartemen/verifikasi-kompartemen.json` | 1,069 |
+| `docs/pc200-10m0/verifikasi.json` | 4,029 |
 | `docs/test-results/editmode-results.xml` | 8,409 |
 | `docs/test-results/playmode-results.xml` | 3,354 |
 | `docs/v12-geometry.png` | 131,585 |

@@ -1,0 +1,160 @@
+{
+  "swatches": [
+    {
+      "name": "Enamel",
+      "hex": "#F8BC12",
+      "metal": 0.23,
+      "rough": 0.32
+    },
+    {
+      "name": "Lip",
+      "hex": "#FFCC30",
+      "metal": 0.26,
+      "rough": 0.29
+    },
+    {
+      "name": "Ochre",
+      "hex": "#B67C17",
+      "metal": 0.28,
+      "rough": 0.41
+    },
+    {
+      "name": "Navy",
+      "hex": "#153864",
+      "metal": 0.18,
+      "rough": 0.31
+    },
+    {
+      "name": "Ivory",
+      "hex": "#F2F2E8",
+      "metal": 0.06,
+      "rough": 0.33
+    },
+    {
+      "name": "Graphite",
+      "hex": "#263138",
+      "metal": 0.43,
+      "rough": 0.41
+    },
+    {
+      "name": "Gasket",
+      "hex": "#192328",
+      "metal": 0.04,
+      "rough": 0.59
+    },
+    {
+      "name": "Deep",
+      "hex": "#10191D",
+      "metal": 0.13,
+      "rough": 0.51
+    },
+    {
+      "name": "Iron",
+      "hex": "#414B50",
+      "metal": 0.68,
+      "rough": 0.57
+    },
+    {
+      "name": "Shoe",
+      "hex": "#505553",
+      "metal": 0.69,
+      "rough": 0.63
+    },
+    {
+      "name": "Wear",
+      "hex": "#8B8D83",
+      "metal": 0.76,
+      "rough": 0.43
+    },
+    {
+      "name": "Satin",
+      "hex": "#778488",
+      "metal": 0.74,
+      "rough": 0.36
+    },
+    {
+      "name": "Chrome",
+      "hex": "#BDCAD0",
+      "metal": 0.88,
+      "rough": 0.19
+    },
+    {
+      "name": "Glass",
+      "hex": "#446673",
+      "metal": 0.34,
+      "rough": 0.17
+    },
+    {
+      "name": "Seat",
+      "hex": "#373D41",
+      "metal": 0.03,
+      "rough": 0.79
+    },
+    {
+      "name": "Amber",
+      "hex": "#F99E27",
+      "metal": 0.08,
+      "rough": 0.22
+    },
+    {
+      "name": "Red",
+      "hex": "#A63727",
+      "metal": 0.13,
+      "rough": 0.28
+    },
+    {
+      "name": "Lamp",
+      "hex": "#D1DEDC",
+      "metal": 0.23,
+      "rough": 0.19
+    },
+    {
+      "name": "SpinBlack",
+      "hex": "#191E20",
+      "metal": 0.31,
+      "rough": 0.23
+    },
+    {
+      "name": "CastAl",
+      "hex": "#808482",
+      "metal": 0.55,
+      "rough": 0.53
+    },
+    {
+      "name": "WarmZinc",
+      "hex": "#ADAA96",
+      "metal": 0.6,
+      "rough": 0.4
+    },
+    {
+      "name": "RubberHose",
+      "hex": "#303436",
+      "metal": 0.04,
+      "rough": 0.78
+    },
+    {
+      "name": "FuelSightGlass",
+      "hex": "#EBCFA6",
+      "metal": 0.03,
+      "rough": 0.19
+    },
+    {
+      "name": "FuelAmber",
+      "hex": "#AB631A",
+      "metal": 0.06,
+      "rough": 0.3
+    },
+    {
+      "name": "FloatRed",
+      "hex": "#B94A32",
+      "metal": 0.12,
+      "rough": 0.4
+    },
+    {
+      "name": "SealPaper",
+      "hex": "#DDD9C7",
+      "metal": 0.1,
+      "rough": 0.43
+    }
+  ]
+}

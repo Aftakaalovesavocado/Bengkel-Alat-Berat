@@ -1,0 +1,32 @@
+{
+  "basis": "Outside looking in; first intersection of each test ray with the actual GLB scene. Geometry only, not label visibility.",
+  "closed": {
+    "R01_MainFuelFilter": 0,
+    "R02_PreFuelFilter": 0,
+    "R03_EngineOilFilter": 0,
+    "R04_AdditionalFuelFilter": 0,
+    "R05_WaterSeparator": 0,
+    "R06_EngineHydraulicPump": 0,
+    "L01_Radiator": 0,
+    "L02_AirFilter": 0
+  },
+  "open": {
+    "R01_MainFuelFilter": 243,
+    "R02_PreFuelFilter": 252,
+    "R03_EngineOilFilter": 295,
+    "R04_AdditionalFuelFilter": 236,
+    "R05_WaterSeparator": 115,
+    "R06_EngineHydraulicPump": 586,
+    "L01_Radiator": 3901,
+    "L02_AirFilter": 2308
+  },
+  "files_sha256": {
+    "PC200-10M0.glb": "36b97d0e1d3d761e1136ba3e271ac2497664e5f1ebdc984104b22857f9b7ef55",
+    "PC200-10M0_ServisTerbuka.glb": "ea8cb12ba399ae2436aa6c91da41c095b2f6009f18badd6a04d7a720f91fad03"
+  },
+  "unchanged_from_accepted_exterior": {
+    "original_meshes": 52,
+    "original_node_transforms": 74,
+    "baseline_sha256": "d5762aff931fb20c1ce651f65ef1a5a0440bce6ec1e102039cc5dc215d751271"
+  }
+}
