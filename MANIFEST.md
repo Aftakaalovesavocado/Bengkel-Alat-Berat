@@ -1,6 +1,6 @@
 # MANIFEST
 
-- File: **226**
+- File: **228**
 - Ukuran total: **21.53 MB**
 
 ## Yang sengaja TIDAK disertakan
@@ -183,6 +183,8 @@
 | `Assets/_Project/Tests/EditMode/BengkelAlatBerat.Tests.EditMode.asmdef.meta` | 166 |
 | `Assets/_Project/Tests/EditMode/PC200ReplicaTests.cs` | 5,941 |
 | `Assets/_Project/Tests/EditMode/PC200ReplicaTests.cs.meta` | 59 |
+| `Assets/_Project/Tests/EditMode/PC200ServiceBayTests.cs` | 3,639 |
+| `Assets/_Project/Tests/EditMode/PC200ServiceBayTests.cs.meta` | 59 |
 | `Assets/_Project/Tests/EditMode/TaskEngineTests.cs` | 5,522 |
 | `Assets/_Project/Tests/EditMode/TaskEngineTests.cs.meta` | 59 |
 | `Assets/_Project/Tests/PlayMode.meta` | 172 |
@@ -236,7 +238,7 @@
 | `docs/pc200-10m0/PC200-10M0_ServisTerbuka.glb` | 4,206,112 |
 | `docs/pc200-10m0/README.md` | 5,194 |
 | `docs/pc200-10m0/kompartemen/PC200-10M0-kompartemen.png` | 709,379 |
-| `docs/pc200-10m0/kompartemen/README.md` | 2,817 |
+| `docs/pc200-10m0/kompartemen/README.md` | 3,628 |
 | `docs/pc200-10m0/kompartemen/air-filter.markers.json` | 55 |
 | `docs/pc200-10m0/kompartemen/air-filter.png` | 863,438 |
 | `docs/pc200-10m0/kompartemen/kanan.markers.json` | 361 |

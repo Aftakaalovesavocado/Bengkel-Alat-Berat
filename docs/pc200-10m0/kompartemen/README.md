@@ -18,6 +18,16 @@
 - **Kiri belakang:** radiator dengan kisi/sirip dan dudukannya. Tidak berisi baterai, air filter atau paket pendingin tambahan.
 - **Kiri depan, tepat di belakang kabin:** rumah air filter silindris dengan penutup bundar, klem dan saluran masuk. Komponen ini bukan bagian ruang radiator meskipun terlihat berdekatan pada foto ketiga.
 
+### Cara memeriksa aset A1 di Unity
+
+Di **Window → General → Test Runner → EditMode**, pilih `PC200ServiceBayTests` lalu jalankan. Tiga uji ini membaca prefab dan scene yang tersimpan:
+
+- **Kompartemen kanan:** keenam komponen berada di ruang servis, mempunyai mesh, dan urutan posisinya sesuai susunan yang dimodelkan. Komponen tidak ikut berputar bersama pintu.
+- **Kompartemen kiri:** radiator berada di ruang belakang dan filter udara di ruang depan; keduanya bukan isi satu panel yang sama.
+- **Tampilan awal:** saat scene Kompartemen dibuka tanpa menekan Play, pintu kanan sudah terbuka dan keenam titik komponen masuk bingkai kamera.
+
+Uji ini mendeteksi perubahan yang merusak susunan model atau tampilan awal. Uji ini tidak memvalidasi ukuran komponen terhadap unit fisik atau urutan SOP servis.
+
 ### Berkas dan batas pemakaian
 
 - `Assets/_Project/Art/PC200-10M0/PC200-10M0.prefab`: prefab utama, pintu tertutup. Semua komponen ada secara fisik di dalam mesh, bukan ditempel sebagai foto. Setiap komponen punya hierarki yang dapat dipilih di Unity.

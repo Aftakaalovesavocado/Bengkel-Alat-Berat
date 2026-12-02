@@ -1,7 +1,7 @@
 {
  "package": "BengkelAlatBerat",
- "file_count": 226,
- "total_bytes": 22571017,
+ "file_count": 228,
+ "total_bytes": 22575526,
  "files": [
   {
    "path": ".gitattributes",
@@ -804,6 +804,16 @@
    "sha256": "038d8916fd16b8ae6f40acbe975ef6e4ff5c3233e1f9e449aaa58a96b0e2c739"
   },
   {
+   "path": "Assets/_Project/Tests/EditMode/PC200ServiceBayTests.cs",
+   "bytes": 3639,
+   "sha256": "4646e0304af3b15d8bd327610b4b5bec9c5543c61538959bf9b3681ea24b84c0"
+  },
+  {
+   "path": "Assets/_Project/Tests/EditMode/PC200ServiceBayTests.cs.meta",
+   "bytes": 59,
+   "sha256": "302d8f7a94acfea02fcde7320397287326a00babe7843517b5c9725b07072d4b"
+  },
+  {
    "path": "Assets/_Project/Tests/EditMode/TaskEngineTests.cs",
    "bytes": 5522,
    "sha256": "f9e756546c89fea779a004652f2a11a5bfcf35b46b36561dfb992395b0b8fff5"
@@ -1070,8 +1080,8 @@
   },
   {
    "path": "docs/pc200-10m0/kompartemen/README.md",
-   "bytes": 2817,
-   "sha256": "a5eb04a92e8c7848d37dfe115eaa21b3b976e43c4a985ca2ce252f7c59ef5f60"
+   "bytes": 3628,
+   "sha256": "02a782e496ac515b6a06eb38671c069ac0f9dff833aac54b055fcf894dc57d41"
   },
   {
    "path": "docs/pc200-10m0/kompartemen/air-filter.markers.json",
