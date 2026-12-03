@@ -1,7 +1,7 @@
 {
  "package": "BengkelAlatBerat",
- "file_count": 228,
- "total_bytes": 22575526,
+ "file_count": 244,
+ "total_bytes": 26960482,
  "files": [
   {
    "path": ".gitattributes",
@@ -409,6 +409,31 @@
    "sha256": "40e0e76cdb889aad21ee38465ec4099d6c2f870137fffedb3fcd730b4c25f99f"
   },
   {
+   "path": "Assets/_Project/Art/PC200-10M0/Tahap3.meta",
+   "bytes": 172,
+   "sha256": "75eb39d5096fc372e03e9fb10dcd095c19156739a3835fc4849326aeb27da0a5"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Tahap3/PC200-10M0_Tahap3.fbx",
+   "bytes": 4299228,
+   "sha256": "ed16a5fccbc8f70201e04548e32c0dccc21dd84529cfa6ad872feb447664ae78"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Tahap3/PC200-10M0_Tahap3.fbx.meta",
+   "bytes": 7596,
+   "sha256": "461aac0dd7e39106a8821dc039b5185d60f51660378044c7bff1d2b56f85c32b"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Tahap3/PC200-10M0_Tahap3.prefab",
+   "bytes": 3638,
+   "sha256": "a35c96217e8e820eb86020edde4af1cd288ad20ea004a776c6793f778d47f369"
+  },
+  {
+   "path": "Assets/_Project/Art/PC200-10M0/Tahap3/PC200-10M0_Tahap3.prefab.meta",
+   "bytes": 213,
+   "sha256": "be01ce400eb5cd247d957eaeab827353245394133f155af63dad15b607b05adf"
+  },
+  {
    "path": "Assets/_Project/Data.meta",
    "bytes": 172,
    "sha256": "843567eff5405b1ddd4b6bd2685297cf55f2a4ee33b0133dbbdc57a37930ab9e"
@@ -474,6 +499,16 @@
    "sha256": "5c5fd4b7a86463160de958803d687303ecfa0d62aca230d3d6a54b76955e962c"
   },
   {
+   "path": "Assets/_Project/Scenes/PC200-10M0_Tahap3.unity",
+   "bytes": 19212,
+   "sha256": "6d85562bc766f42f8f3fb4de1e685b4a845e5d24514089ae00531b508986148b"
+  },
+  {
+   "path": "Assets/_Project/Scenes/PC200-10M0_Tahap3.unity.meta",
+   "bytes": 214,
+   "sha256": "3dcab08af8bc0d7d8abac2e0ec2122f811500d07ca0fe5f7f2575a480a43b3f9"
+  },
+  {
    "path": "Assets/_Project/Scenes/Workshop.unity",
    "bytes": 2685941,
    "sha256": "16cf2c971c6f6fb62ca8898bb36f2b082cf2f762bb901df12e6ec72f7a7df18a"
@@ -502,6 +537,16 @@
    "path": "Assets/_Project/Scripts/Art/PC200InspectionOrbit.cs.meta",
    "bytes": 59,
    "sha256": "112a9330b6b9e9df039469ee03c795b1fef8cc3590028c3596cf70971023558f"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Art/PC200Stage3Inspection.cs",
+   "bytes": 12375,
+   "sha256": "40f711ab5c73da5ed89c1dcf4b826f7c73e4bbf6f08abb97dd4fbd20f0dbe082"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Art/PC200Stage3Inspection.cs.meta",
+   "bytes": 59,
+   "sha256": "f828348e734c36df5740145770f5025ea3d5c66fd75356be41150769d28a33f0"
   },
   {
    "path": "Assets/_Project/Scripts/BengkelAlatBerat.Runtime.asmdef",
@@ -572,6 +617,16 @@
    "path": "Assets/_Project/Scripts/Editor/GeometryDumper.cs.meta",
    "bytes": 59,
    "sha256": "449821d60a85289948f80e1bae6a544894fc54358151cbf77400ad80d0b50cd1"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Editor/PC200Stage3Asset.cs",
+   "bytes": 10705,
+   "sha256": "27fbdeb7a84690df23b3e737793ee4ccb8bca1515adbadbcc5ff633e567a7fd0"
+  },
+  {
+   "path": "Assets/_Project/Scripts/Editor/PC200Stage3Asset.cs.meta",
+   "bytes": 59,
+   "sha256": "e1e7f2bcefeab21b7a38347c3ed6bec0b309146f628a6ff1b9e88335dfdc2a59"
   },
   {
    "path": "Assets/_Project/Scripts/Editor/SceneCli.cs",
@@ -814,6 +869,16 @@
    "sha256": "302d8f7a94acfea02fcde7320397287326a00babe7843517b5c9725b07072d4b"
   },
   {
+   "path": "Assets/_Project/Tests/EditMode/PC200Stage3Tests.cs",
+   "bytes": 9645,
+   "sha256": "de42175461c59fdeddf53890683459592af6384d2b651235484633b406dc629f"
+  },
+  {
+   "path": "Assets/_Project/Tests/EditMode/PC200Stage3Tests.cs.meta",
+   "bytes": 59,
+   "sha256": "1292cdf0cc5aeebea70ea444e96c99319b0194c4a226992b8cfd3b4d3a65f180"
+  },
+  {
    "path": "Assets/_Project/Tests/EditMode/TaskEngineTests.cs",
    "bytes": 5522,
    "sha256": "f9e756546c89fea779a004652f2a11a5bfcf35b46b36561dfb992395b0b8fff5"
@@ -847,6 +912,16 @@
    "path": "Assets/_Project/Tests/PlayMode/PC200InspectionOrbitTests.cs.meta",
    "bytes": 59,
    "sha256": "f61ec20d0c887af711a98f936b3a4b4deacb77f4b93948f1e11089923eb642e5"
+  },
+  {
+   "path": "Assets/_Project/Tests/PlayMode/PC200Stage3PlayTests.cs",
+   "bytes": 19516,
+   "sha256": "7f526de7254c0763c370ec9d192dababb57380352072da2f51f7dbdc0d8cde05"
+  },
+  {
+   "path": "Assets/_Project/Tests/PlayMode/PC200Stage3PlayTests.cs.meta",
+   "bytes": 59,
+   "sha256": "bbe7a338f7c4480c9b08586d93bc2bd489f026dc80b1b61dc08f8b9f47976e02"
   },
   {
    "path": "Assets/_Project/Tests/PlayMode/SceneSmokeTests.cs",
@@ -990,8 +1065,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 15673,
-   "sha256": "b21fbb274c7fb5b1c4a4237c71b72612a22d0e8b7952faec1f63227e702ad126"
+   "bytes": 16711,
+   "sha256": "b01ec2f8d28aa31df072e224ec36f81827ad266a08c0d63b6f48f15653ab9bdf"
   },
   {
    "path": "Tools/core-selftest/CoreSelftest.csproj",
@@ -1117,6 +1192,11 @@
    "path": "docs/pc200-10m0/kompartemen/verifikasi-kompartemen.json",
    "bytes": 1069,
    "sha256": "d46b161adcabba7b30bad95c989e3159d07bfba7b1d3bfe2fb43b152d437c2a1"
+  },
+  {
+   "path": "docs/pc200-10m0/tahap3/README.md",
+   "bytes": 1168,
+   "sha256": "0fa9eb7068cb4a1d4deabd2e096bd83fc46b7a2ff8a4f861de7cfc06997f36fc"
   },
   {
    "path": "docs/pc200-10m0/verifikasi.json",

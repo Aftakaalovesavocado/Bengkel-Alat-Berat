@@ -11,6 +11,8 @@ servis. Scene aset tidak mengubah SOP, quest, atau titik interaksi di Workshop.
 
 | Scene | Isi | Kontrol |
 |---|---|---|
+| `Chapter1_Walkaround.unity` | Chapter 1: atur tampilan atau baca buku 11 komponen sebelum mengitari PC200-10M0; latihan dan uji mandiri 8 soal. [Panduan bermain](docs/pembelajaran/Chapter%201%20-%20Panduan%20Bermain.md) | `F11` layar penuh, `B` buku, `Tab` menu, `WASD` + mouse, `E` periksa, `F` detail track, `H` petunjuk |
+| `Chapter2_BehindTheCovers.unity` | Chapter 2: buka empat akses, amati dek dan tunjuk sembilan komponen inti. Uji Mandiri 7 soal. [Panduan bermain v1.1](docs/pembelajaran/Chapter%202%20-%20Panduan%20Bermain%20v1.1.md) | `E` buka/tutup atau pilih, `F` detail, `Q` lembar soal, `Esc` kembali, `Tab` menu, `F11` layar penuh |
 | `PC200-10M0_Inspeksi.unity` | Replika 1:1 pose angkut di studio, tiang mistar 1 m di luar unit | seret kiri orbit, seret kanan geser, roda zoom, `1` `2` `3`, `F` |
 | `PC200-10M0_Kompartemen.unity` | Tiga kompartemen servis: kanan (enam komponen), radiator kiri belakang, air filter kiri depan | `4` `5` `6`, `1`/`F` |
 | `PC200-10M0_Tahap3.unity` | Titik servis: dek atas (swing machinery, control valve), bawah mesin (drain oli mesin & swing terpisah), tuas tangki BBM, tutup tangki hidraulik | `7` `8` `9` `0`, `E` `M` `S`, `H` |
@@ -18,9 +20,10 @@ servis. Scene aset tidak mengubah SOP, quest, atau titik interaksi di Workshop.
 | `PC200-10M0_Lengkap.unity` | Satu unit dengan akses Tahap 1–4 sekaligus; prefab `UnitLengkap/PC200-10M0_Lengkap.prefab` | `4` `8` `K` `L` `R` |
 | `Workshop.unity` | Blockout workshop + SOP interaktif + HUD checklist (dibuat lewat menu generator) | `WASD` `Shift` `E` `Esc` |
 
+**Main di Windows tanpa Unity:** tutup game versi lama, ekstrak seluruh `Builds/Chapter2-PC200-10M0-Windows-x64-v1.1.zip` ke folder baru, lalu jalankan `Chapter2.exe`. Pilih **Mulai di pos kanan** atau, jika tutorial sudah selesai, **Kembali ke bengkel**. Tidak perlu menyalin progres. Chapter 1 tetap ada di paket ini. [Panduan PDF v1.1](docs/pembelajaran/Chapter%202%20-%20Panduan%20Bermain%20v1.1.pdf) · [Pratinjau latihan](docs/pembelajaran/Chapter%202%20-%20Pratinjau.png) · [Hasil verifikasi v1.1](docs/pembelajaran/Chapter%202%20-%20Verifikasi%20v1.1.md).
+
 Dokumen tiap aset ada di `docs/pc200-10m0/`: inspeksi (`README.md`), `kompartemen/`, `tahap3/`,
-`tahap4/`, `unit-lengkap/`. Semua scene di tabel ini tersimpan di repo; tidak perlu generator
-untuk membukanya, kecuali `Workshop` yang memang dibuat dari menu.
+`tahap4/`, `unit-lengkap/`. Tabel mencakup proyek pengembangan; lihat **Yang sudah terbit dan yang belum** untuk isi repo ini.
 
 ## Status pekerjaan
 
@@ -69,15 +72,9 @@ tidak ada bagian yang menembus tanah atau melampaui batas unit:
 
 ## Yang sudah terbit dan yang belum
 
-Repo ini terbit bertahap. Potongan saat ini memuat **scene Kompartemen & Inspeksi** beserta aset
-yang benar-benar direferensikannya: prefab `PC200-10M0`, FBX hasil ekspor, 27 material URP, skrip
-orbit, uji `PC200ReplicaTests` / `PC200InspectionOrbitTests`, dan `docs/pc200-10m0/` untuk kedua
-tampak itu.
+**Tersedia di GitHub:** Workshop, A1 (Inspeksi dan Kompartemen), serta **A2 bagian pertama — [titik servis Tahap 3](docs/pc200-10m0/tahap3/README.md)**. Scene Tahap 3 memuat dek atas, pelat akses bawah mesin, tuas bahan bakar dan bagian atas tangki hidraulik. Buka scene langsung dari folder `Assets/_Project/Scenes/`.
 
-Belum terbit: scene `PC200-10M0_Tahap3`, `PC200-10M0_Tahap4`, `PC200-10M0_Lengkap`, isi
-`docs/pc200-10m0/tahap3/`, `tahap4/`, `unit-lengkap/`, uji `PC200Stage3*` / `PC200Stage4*` /
-`PC200Complete*`, dan skrip `Art/PC200Stage3*` / `PC200Stage4*` / `PC200Complete*`. Jadi tabel
-scene di atas menggambarkan isi proyek, bukan isi repo ini.
+**Belum diterbitkan:** Tahap 4 (kap mesin dan plug oli), unit gabungan Tahap 1–4, serta Chapter 1. Arsip uji proyek lengkap bukan daftar aset yang tersedia di repo publik.
 
 ## Cara menjalankan pertama kali
 

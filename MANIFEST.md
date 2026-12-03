@@ -1,7 +1,7 @@
 # MANIFEST
 
-- File: **228**
-- Ukuran total: **21.53 MB**
+- File: **244**
+- Ukuran total: **25.71 MB**
 
 ## Yang sengaja TIDAK disertakan
 
@@ -104,6 +104,11 @@
 | `Assets/_Project/Art/PC200-10M0/PC200-10M0_Geometry.fbx.meta` | 7,596 |
 | `Assets/_Project/Art/PC200-10M0/PaintPalette.json` | 2,672 |
 | `Assets/_Project/Art/PC200-10M0/PaintPalette.json.meta` | 158 |
+| `Assets/_Project/Art/PC200-10M0/Tahap3.meta` | 172 |
+| `Assets/_Project/Art/PC200-10M0/Tahap3/PC200-10M0_Tahap3.fbx` | 4,299,228 |
+| `Assets/_Project/Art/PC200-10M0/Tahap3/PC200-10M0_Tahap3.fbx.meta` | 7,596 |
+| `Assets/_Project/Art/PC200-10M0/Tahap3/PC200-10M0_Tahap3.prefab` | 3,638 |
+| `Assets/_Project/Art/PC200-10M0/Tahap3/PC200-10M0_Tahap3.prefab.meta` | 213 |
 | `Assets/_Project/Data.meta` | 172 |
 | `Assets/_Project/Data/Tasks.meta` | 172 |
 | `Assets/_Project/Data/Tasks/TaskDef_FuelPreFilter.asset` | 3,096 |
@@ -117,12 +122,16 @@
 | `Assets/_Project/Scenes/PC200-10M0_Inspeksi.unity.meta` | 155 |
 | `Assets/_Project/Scenes/PC200-10M0_Kompartemen.unity` | 44,539 |
 | `Assets/_Project/Scenes/PC200-10M0_Kompartemen.unity.meta` | 155 |
+| `Assets/_Project/Scenes/PC200-10M0_Tahap3.unity` | 19,212 |
+| `Assets/_Project/Scenes/PC200-10M0_Tahap3.unity.meta` | 214 |
 | `Assets/_Project/Scenes/Workshop.unity` | 2,685,941 |
 | `Assets/_Project/Scenes/Workshop.unity.meta` | 155 |
 | `Assets/_Project/Scripts.meta` | 172 |
 | `Assets/_Project/Scripts/Art.meta` | 172 |
 | `Assets/_Project/Scripts/Art/PC200InspectionOrbit.cs` | 8,064 |
 | `Assets/_Project/Scripts/Art/PC200InspectionOrbit.cs.meta` | 59 |
+| `Assets/_Project/Scripts/Art/PC200Stage3Inspection.cs` | 12,375 |
+| `Assets/_Project/Scripts/Art/PC200Stage3Inspection.cs.meta` | 59 |
 | `Assets/_Project/Scripts/BengkelAlatBerat.Runtime.asmdef` | 224 |
 | `Assets/_Project/Scripts/BengkelAlatBerat.Runtime.asmdef.meta` | 166 |
 | `Assets/_Project/Scripts/Content.meta` | 172 |
@@ -137,6 +146,8 @@
 | `Assets/_Project/Scripts/Editor/BlockoutSceneGenerator.cs.meta` | 59 |
 | `Assets/_Project/Scripts/Editor/GeometryDumper.cs` | 1,966 |
 | `Assets/_Project/Scripts/Editor/GeometryDumper.cs.meta` | 59 |
+| `Assets/_Project/Scripts/Editor/PC200Stage3Asset.cs` | 10,705 |
+| `Assets/_Project/Scripts/Editor/PC200Stage3Asset.cs.meta` | 59 |
 | `Assets/_Project/Scripts/Editor/SceneCli.cs` | 592 |
 | `Assets/_Project/Scripts/Editor/SceneCli.cs.meta` | 59 |
 | `Assets/_Project/Scripts/Editor/SetupUrp.cs` | 3,187 |
@@ -185,6 +196,8 @@
 | `Assets/_Project/Tests/EditMode/PC200ReplicaTests.cs.meta` | 59 |
 | `Assets/_Project/Tests/EditMode/PC200ServiceBayTests.cs` | 3,639 |
 | `Assets/_Project/Tests/EditMode/PC200ServiceBayTests.cs.meta` | 59 |
+| `Assets/_Project/Tests/EditMode/PC200Stage3Tests.cs` | 9,645 |
+| `Assets/_Project/Tests/EditMode/PC200Stage3Tests.cs.meta` | 59 |
 | `Assets/_Project/Tests/EditMode/TaskEngineTests.cs` | 5,522 |
 | `Assets/_Project/Tests/EditMode/TaskEngineTests.cs.meta` | 59 |
 | `Assets/_Project/Tests/PlayMode.meta` | 172 |
@@ -192,6 +205,8 @@
 | `Assets/_Project/Tests/PlayMode/BengkelAlatBerat.Tests.PlayMode.asmdef.meta` | 166 |
 | `Assets/_Project/Tests/PlayMode/PC200InspectionOrbitTests.cs` | 7,341 |
 | `Assets/_Project/Tests/PlayMode/PC200InspectionOrbitTests.cs.meta` | 59 |
+| `Assets/_Project/Tests/PlayMode/PC200Stage3PlayTests.cs` | 19,516 |
+| `Assets/_Project/Tests/PlayMode/PC200Stage3PlayTests.cs.meta` | 59 |
 | `Assets/_Project/Tests/PlayMode/SceneSmokeTests.cs` | 3,188 |
 | `Assets/_Project/Tests/PlayMode/SceneSmokeTests.cs.meta` | 59 |
 | `Packages/manifest.json` | 390 |
@@ -220,7 +235,7 @@
 | `ProjectSettings/UnityConnectSettings.asset` | 1,063 |
 | `ProjectSettings/VFXManager.asset` | 525 |
 | `ProjectSettings/VersionControlSettings.asset` | 172 |
-| `README.md` | 15,673 |
+| `README.md` | 16,711 |
 | `Tools/core-selftest/CoreSelftest.csproj` | 1,217 |
 | `Tools/core-selftest/Program.cs` | 8,855 |
 | `Tools/geometry-verify/README.md` | 2,874 |
@@ -246,6 +261,7 @@
 | `docs/pc200-10m0/kompartemen/radiator.markers.json` | 54 |
 | `docs/pc200-10m0/kompartemen/radiator.png` | 1,144,326 |
 | `docs/pc200-10m0/kompartemen/verifikasi-kompartemen.json` | 1,069 |
+| `docs/pc200-10m0/tahap3/README.md` | 1,168 |
 | `docs/pc200-10m0/verifikasi.json` | 4,029 |
 | `docs/test-results/editmode-results.xml` | 25,087 |
 | `docs/test-results/playmode-results.xml` | 19,616 |
