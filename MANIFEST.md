@@ -1,7 +1,7 @@
 # MANIFEST
 
-- File: **244**
-- Ukuran total: **25.71 MB**
+- File: **245**
+- Ukuran total: **25.73 MB**
 
 ## Yang sengaja TIDAK disertakan
 
@@ -235,7 +235,7 @@
 | `ProjectSettings/UnityConnectSettings.asset` | 1,063 |
 | `ProjectSettings/VFXManager.asset` | 525 |
 | `ProjectSettings/VersionControlSettings.asset` | 172 |
-| `README.md` | 16,711 |
+| `README.md` | 17,938 |
 | `Tools/core-selftest/CoreSelftest.csproj` | 1,217 |
 | `Tools/core-selftest/Program.cs` | 8,855 |
 | `Tools/geometry-verify/README.md` | 2,874 |
@@ -263,6 +263,7 @@
 | `docs/pc200-10m0/kompartemen/verifikasi-kompartemen.json` | 1,069 |
 | `docs/pc200-10m0/tahap3/README.md` | 1,168 |
 | `docs/pc200-10m0/verifikasi.json` | 4,029 |
+| `docs/pembelajaran/chapter-1-storyboard.md` | 16,469 |
 | `docs/test-results/editmode-results.xml` | 25,087 |
 | `docs/test-results/playmode-results.xml` | 19,616 |
 | `docs/v12-geometry.png` | 131,585 |

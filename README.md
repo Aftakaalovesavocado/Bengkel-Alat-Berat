@@ -13,12 +13,15 @@ servis. Scene aset tidak mengubah SOP, quest, atau titik interaksi di Workshop.
 |---|---|---|
 | `Chapter1_Walkaround.unity` | Chapter 1: atur tampilan atau baca buku 11 komponen sebelum mengitari PC200-10M0; latihan dan uji mandiri 8 soal. [Panduan bermain](docs/pembelajaran/Chapter%201%20-%20Panduan%20Bermain.md) | `F11` layar penuh, `B` buku, `Tab` menu, `WASD` + mouse, `E` periksa, `F` detail track, `H` petunjuk |
 | `Chapter2_BehindTheCovers.unity` | Chapter 2: buka empat akses, amati dek dan tunjuk sembilan komponen inti. Uji Mandiri 7 soal. [Panduan bermain v1.1](docs/pembelajaran/Chapter%202%20-%20Panduan%20Bermain%20v1.1.md) | `E` buka/tutup atau pilih, `F` detail, `Q` lembar soal, `Esc` kembali, `Tab` menu, `F11` layar penuh |
+| `Chapter3_FirstMission.unity` | Chapter 3: dua kartu kerja (filter BBM utama dan pre-filter), masing-masing dengan tutorial dan Uji Mandiri. [Panduan bermain v1.1](docs/pembelajaran/Chapter%203%20-%20Panduan%20Bermain%20v1.1.md) | `E` pilih benda, klik tindakan, `F` lihat dekat, `Q` kartu kerja, `Tab` menu, `F11` layar penuh |
 | `PC200-10M0_Inspeksi.unity` | Replika 1:1 pose angkut di studio, tiang mistar 1 m di luar unit | seret kiri orbit, seret kanan geser, roda zoom, `1` `2` `3`, `F` |
 | `PC200-10M0_Kompartemen.unity` | Tiga kompartemen servis: kanan (enam komponen), radiator kiri belakang, air filter kiri depan | `4` `5` `6`, `1`/`F` |
 | `PC200-10M0_Tahap3.unity` | Titik servis: dek atas (swing machinery, control valve), bawah mesin (drain oli mesin & swing terpisah), tuas tangki BBM, tutup tangki hidraulik | `7` `8` `9` `0`, `E` `M` `S`, `H` |
 | `PC200-10M0_Tahap4.unity` | Kompartemen mesin: kap belakang dan plug pengisian oli mesin (leher tetap di mesin) | `4` `E` `P` `2` |
 | `PC200-10M0_Lengkap.unity` | Satu unit dengan akses Tahap 1–4 sekaligus; prefab `UnitLengkap/PC200-10M0_Lengkap.prefab` | `4` `8` `K` `L` `R` |
 | `Workshop.unity` | Blockout workshop + SOP interaktif + HUD checklist (dibuat lewat menu generator) | `WASD` `Shift` `E` `Esc` |
+
+**Paket tiga bab — Chapter 3 v1.1 (Windows 64-bit):** tutup game lama, ekstrak seluruh `Builds/Chapter3-PC200-10M0-Windows-x64-v1.1.zip` ke folder baru, lalu jalankan `Chapter3.exe`. Mulai dari **Ganti filter BBM utama → Mulai tutorial**. Jika berkunjung ke Bab 2, gunakan **Kembali ke Chapter 3** di layar awal atau menu jeda Bab 2. Kunjungan tidak mengubah hasil siswa. Untuk Uji Mandiri gunakan v1.1, bukan paket pertama. [Panduan PDF](docs/pembelajaran/Chapter%203%20-%20Panduan%20Bermain%20v1.1.pdf) · [Pratinjau](docs/pembelajaran/Chapter%203%20-%20Pratinjau%20v1.1.png) · [Profil simulasi](docs/pembelajaran/Chapter%203%20-%20Profil%20Simulasi.md) · [Verifikasi](docs/pembelajaran/Chapter%203%20-%20Verifikasi%20v1.1.md).
 
 **Main di Windows tanpa Unity:** tutup game versi lama, ekstrak seluruh `Builds/Chapter2-PC200-10M0-Windows-x64-v1.1.zip` ke folder baru, lalu jalankan `Chapter2.exe`. Pilih **Mulai di pos kanan** atau, jika tutorial sudah selesai, **Kembali ke bengkel**. Tidak perlu menyalin progres. Chapter 1 tetap ada di paket ini. [Panduan PDF v1.1](docs/pembelajaran/Chapter%202%20-%20Panduan%20Bermain%20v1.1.pdf) · [Pratinjau latihan](docs/pembelajaran/Chapter%202%20-%20Pratinjau.png) · [Hasil verifikasi v1.1](docs/pembelajaran/Chapter%202%20-%20Verifikasi%20v1.1.md).
 
@@ -74,7 +77,9 @@ tidak ada bagian yang menembus tanah atau melampaui batas unit:
 
 **Tersedia di GitHub:** Workshop, A1 (Inspeksi dan Kompartemen), serta **A2 bagian pertama — [titik servis Tahap 3](docs/pc200-10m0/tahap3/README.md)**. Scene Tahap 3 memuat dek atas, pelat akses bawah mesin, tuas bahan bakar dan bagian atas tangki hidraulik. Buka scene langsung dari folder `Assets/_Project/Scenes/`.
 
-**Belum diterbitkan:** Tahap 4 (kap mesin dan plug oli), unit gabungan Tahap 1–4, serta Chapter 1. Arsip uji proyek lengkap bukan daftar aset yang tersedia di repo publik.
+**Chapter 1:** [Storyboard — Kenali unit dari luar](docs/pembelajaran/chapter-1-storyboard.md). Yang tersedia hanya rancangan pembelajaran.
+
+**Belum diterbitkan:** Tahap 4 (kap mesin dan plug oli), unit gabungan Tahap 1–4, serta scene dan build Chapter 1. Arsip uji proyek lengkap bukan daftar aset yang tersedia di repo publik.
 
 ## Cara menjalankan pertama kali
 
