@@ -79,6 +79,8 @@ tidak ada bagian yang menembus tanah atau melampaui batas unit:
 
 **Chapter 1:** [Storyboard — Kenali unit dari luar](docs/pembelajaran/chapter-1-storyboard.md). Yang tersedia hanya rancangan pembelajaran.
 
+**Storyboard lanjutan:** [Chapter 3 — Servis filter bahan bakar](docs/pembelajaran/chapter-3-storyboard.md) · [Chapter 4 — Inspeksi sistem oli dan servis oli mesin](docs/pembelajaran/chapter-4-storyboard.md). Keduanya dokumen rancangan, bukan rilis misi yang bisa dimainkan.
+
 **Belum diterbitkan:** Tahap 4 (kap mesin dan plug oli), unit gabungan Tahap 1–4, serta scene dan build Chapter 1. Arsip uji proyek lengkap bukan daftar aset yang tersedia di repo publik.
 
 ## Cara menjalankan pertama kali
