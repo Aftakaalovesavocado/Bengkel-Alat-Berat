@@ -7,11 +7,13 @@ Proyek berjalan di dua jalur yang sengaja dipisah. **Workshop** adalah blockout 
 (fokus mekanik permainan). **Aset PC200-10M0** adalah replika 1:1 untuk inspeksi dan pengenalan titik
 servis. Scene aset tidak mengubah SOP, quest, atau titik interaksi di Workshop.
 
-## Scene yang bisa dibuka sekarang
+**Mainkan Chapter 1 versi pertama:** [unduh demo Windows 64-bit](https://github.com/Aftakaalovesavocado/Bengkel-Alat-Berat/releases/tag/chapter-1-v1), ekstrak seluruh ZIP, lalu buka `Chapter1.exe`. Kontrol ada di `Mulai di sini.txt`.
+
+## Scene dalam proyek pengembangan
 
 | Scene | Isi | Kontrol |
 |---|---|---|
-| `Chapter1_Walkaround.unity` | Chapter 1: atur tampilan atau baca buku 11 komponen sebelum mengitari PC200-10M0; latihan dan uji mandiri 8 soal. [Panduan bermain](docs/pembelajaran/Chapter%201%20-%20Panduan%20Bermain.md) | `F11` layar penuh, `B` buku, `Tab` menu, `WASD` + mouse, `E` periksa, `F` detail track, `H` petunjuk |
+| `Chapter1_Walkaround.unity` | Build publik versi pertama: kenali komponen dari luar dan ikuti uji mandiri. Scene sumber tidak disertakan. | `WASD` + mouse, `E` periksa, `F` detail track, `H` petunjuk |
 | `Chapter2_BehindTheCovers.unity` | Chapter 2: buka empat akses, amati dek dan tunjuk sembilan komponen inti. Uji Mandiri 7 soal. [Panduan bermain v1.1](docs/pembelajaran/Chapter%202%20-%20Panduan%20Bermain%20v1.1.md) | `E` buka/tutup atau pilih, `F` detail, `Q` lembar soal, `Esc` kembali, `Tab` menu, `F11` layar penuh |
 | `Chapter3_FirstMission.unity` | Chapter 3: dua kartu kerja (filter BBM utama dan pre-filter), masing-masing dengan tutorial dan Uji Mandiri. [Panduan bermain v1.1](docs/pembelajaran/Chapter%203%20-%20Panduan%20Bermain%20v1.1.md) | `E` pilih benda, klik tindakan, `F` lihat dekat, `Q` kartu kerja, `Tab` menu, `F11` layar penuh |
 | `PC200-10M0_Inspeksi.unity` | Replika 1:1 pose angkut di studio, tiang mistar 1 m di luar unit | seret kiri orbit, seret kanan geser, roda zoom, `1` `2` `3`, `F` |
@@ -20,10 +22,6 @@ servis. Scene aset tidak mengubah SOP, quest, atau titik interaksi di Workshop.
 | `PC200-10M0_Tahap4.unity` | Kompartemen mesin: kap belakang dan plug pengisian oli mesin (leher tetap di mesin) | `4` `E` `P` `2` |
 | `PC200-10M0_Lengkap.unity` | Satu unit dengan akses Tahap 1–4 sekaligus; prefab `UnitLengkap/PC200-10M0_Lengkap.prefab` | `4` `8` `K` `L` `R` |
 | `Workshop.unity` | Blockout workshop + SOP interaktif + HUD checklist (dibuat lewat menu generator) | `WASD` `Shift` `E` `Esc` |
-
-**Paket tiga bab — Chapter 3 v1.1 (Windows 64-bit):** tutup game lama, ekstrak seluruh `Builds/Chapter3-PC200-10M0-Windows-x64-v1.1.zip` ke folder baru, lalu jalankan `Chapter3.exe`. Mulai dari **Ganti filter BBM utama → Mulai tutorial**. Jika berkunjung ke Bab 2, gunakan **Kembali ke Chapter 3** di layar awal atau menu jeda Bab 2. Kunjungan tidak mengubah hasil siswa. Untuk Uji Mandiri gunakan v1.1, bukan paket pertama. [Panduan PDF](docs/pembelajaran/Chapter%203%20-%20Panduan%20Bermain%20v1.1.pdf) · [Pratinjau](docs/pembelajaran/Chapter%203%20-%20Pratinjau%20v1.1.png) · [Profil simulasi](docs/pembelajaran/Chapter%203%20-%20Profil%20Simulasi.md) · [Verifikasi](docs/pembelajaran/Chapter%203%20-%20Verifikasi%20v1.1.md).
-
-**Main di Windows tanpa Unity:** tutup game versi lama, ekstrak seluruh `Builds/Chapter2-PC200-10M0-Windows-x64-v1.1.zip` ke folder baru, lalu jalankan `Chapter2.exe`. Pilih **Mulai di pos kanan** atau, jika tutorial sudah selesai, **Kembali ke bengkel**. Tidak perlu menyalin progres. Chapter 1 tetap ada di paket ini. [Panduan PDF v1.1](docs/pembelajaran/Chapter%202%20-%20Panduan%20Bermain%20v1.1.pdf) · [Pratinjau latihan](docs/pembelajaran/Chapter%202%20-%20Pratinjau.png) · [Hasil verifikasi v1.1](docs/pembelajaran/Chapter%202%20-%20Verifikasi%20v1.1.md).
 
 Dokumen tiap aset ada di `docs/pc200-10m0/`: inspeksi (`README.md`), `kompartemen/`, `tahap3/`,
 `tahap4/`, `unit-lengkap/`. Tabel mencakup proyek pengembangan; lihat **Yang sudah terbit dan yang belum** untuk isi repo ini.
@@ -77,11 +75,11 @@ tidak ada bagian yang menembus tanah atau melampaui batas unit:
 
 **Tersedia di GitHub:** Workshop, A1 (Inspeksi dan Kompartemen), serta **A2 bagian pertama — [titik servis Tahap 3](docs/pc200-10m0/tahap3/README.md)**. Scene Tahap 3 memuat dek atas, pelat akses bawah mesin, tuas bahan bakar dan bagian atas tangki hidraulik. Buka scene langsung dari folder `Assets/_Project/Scenes/`.
 
-**Chapter 1:** [Storyboard — Kenali unit dari luar](docs/pembelajaran/chapter-1-storyboard.md). Yang tersedia hanya rancangan pembelajaran.
+**Chapter 1:** [Storyboard — Kenali unit dari luar](docs/pembelajaran/chapter-1-storyboard.md). [Demo Windows versi pertama](https://github.com/Aftakaalovesavocado/Bengkel-Alat-Berat/releases/tag/chapter-1-v1) tersedia terpisah dari source project.
 
 **Storyboard lanjutan:** [Chapter 2 — Kenali komponen di balik panel](docs/pembelajaran/chapter-2-storyboard.md) · [Chapter 3 — Servis filter bahan bakar](docs/pembelajaran/chapter-3-storyboard.md) · [Chapter 4 — Inspeksi sistem oli dan servis oli mesin](docs/pembelajaran/chapter-4-storyboard.md). Semua storyboard ini merupakan dokumen rancangan, bukan rilis misi yang bisa dimainkan.
 
-**Belum diterbitkan:** Tahap 4 (kap mesin dan plug oli), unit gabungan Tahap 1–4, serta scene dan build Chapter 1. Arsip uji proyek lengkap bukan daftar aset yang tersedia di repo publik.
+**Belum diterbitkan:** Tahap 4 (kap mesin dan plug oli), unit gabungan Tahap 1–4, serta scene sumber dan build V2 Chapter 1. Arsip uji proyek lengkap bukan daftar aset yang tersedia di repo publik.
 
 ## Cara menjalankan pertama kali
 
