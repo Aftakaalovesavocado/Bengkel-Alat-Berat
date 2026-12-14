@@ -8,6 +8,8 @@ target: siswa SMK sederajat, pemula
 
 # Chapter 2 — Behind the Covers: Kenali komponen di balik panel
 
+![Peta Akses Servis — Chapter 2](visual/chapter-2.png)
+
 **Tujuan:** siswa bisa memilih akses yang tepat untuk menemukan komponen, membedakan komponen yang berdekatan, dan menjelaskan hubungan dasar mesin, pompa hidraulik, control valve, dan swing motor. Chapter ini berhenti pada **buka akses → amati → identifikasi → tutup akses**. Tidak ada pekerjaan servis.
 
 **Sambungan dari** [Chapter 1 — Introduction](chapter-1-storyboard.md): mulai di pos sisi kanan, dengan unit diam, mesin mati, dan semua akses tertutup. Arah kiri–kanan tetap dari posisi operator (OMM PEN01607-00, 1-7; PDF 8).[1] Batas tersebut adalah aturan simulasi, bukan prosedur keselamatan lengkap untuk unit asli.

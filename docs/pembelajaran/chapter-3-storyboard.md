@@ -8,11 +8,11 @@ target: siswa SMK sederajat, pemula
 
 # Chapter 3 — First Mission: Servis filter bahan bakar
 
+![Alur Misi Filter BBM — Chapter 3](visual/chapter-3.png)
+
 **Tujuan akhir:** siswa bisa menemukan filter BBM utama dan pre-filter di balik pintu servis yang sama, memilih suku cadang berdasarkan label pekerjaan, dan menyelesaikan simulasi penggantian tanpa melewati pemeriksaan yang penting. **Pelajaran 3** mengajarkan misi filter utama; **Pelajaran 4** mengulang alur umum dengan lebih sedikit arahan dan menambahkan mangkuk sedimen, drain, serta konektor sensor pre-filter. Ini latihan virtual, bukan panduan praktik pada unit asli.
 
 Lanjutan [Chapter 2 — Behind the Covers](chapter-2-storyboard.md). Pemain mulai di pos sisi kanan. Unit diam, mesin mati, kesiapan servis belum dikonfirmasi, pintu tertutup, dan kit ada di meja. Gunakan prefab yang sama; kembali ke keadaan awal untuk tiap misi dan tiap uji. Tidak ada pekerjaan pada filter tambahan atau *water separator* eksternal dalam skenario dasar sebelum konfigurasi ditetapkan.[1][2][3]
-
-> Publikasi ini memuat storyboard teks. Urutan adegan dan interaksi dijabarkan pada tabel di bawah.
 
 ## 1. Storyboard adegan
 

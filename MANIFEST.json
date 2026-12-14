@@ -1,7 +1,7 @@
 {
  "package": "BengkelAlatBerat",
- "file_count": 250,
- "total_bytes": 27281037,
+ "file_count": 254,
+ "total_bytes": 28698540,
  "files": [
   {
    "path": ".gitattributes",
@@ -1210,28 +1210,48 @@
   },
   {
    "path": "docs/pembelajaran/chapter-1-storyboard.md",
-   "bytes": 16469,
-   "sha256": "10ddfbb53036cec2003958438f0b1404b8bca0c2f78490f710afbc8aa124000b"
+   "bytes": 16525,
+   "sha256": "33e63187fe143cccdbef5f50cad12f7f207615452d224da2b736032f69a12022"
   },
   {
    "path": "docs/pembelajaran/chapter-2-storyboard.md",
-   "bytes": 16463,
-   "sha256": "47b69d3f1f220adb7fb1e786cfccefc61cbd7495084b9e40703ec3dd5cf546a2"
+   "bytes": 16521,
+   "sha256": "f49018fe3f177a2d4efbd262c0328105853c8acee99b1a1d79ffc38366ad3ae0"
   },
   {
    "path": "docs/pembelajaran/chapter-3-storyboard.md",
-   "bytes": 15007,
-   "sha256": "f2316ebca606d1a4139611e10b746a45b804bcde79101e79003904c9f2d833aa"
+   "bytes": 14967,
+   "sha256": "776e3dc22566c578164f977eac42286f44115953953d8f2e1b0ec9db77824fb9"
   },
   {
    "path": "docs/pembelajaran/chapter-4-storyboard.md",
-   "bytes": 17407,
-   "sha256": "2dcf61e996ea5c7eeb593a6eaadea8854b70d69a4437d97bd970005af76552fb"
+   "bytes": 17364,
+   "sha256": "b701879b4b201d83d8aed7b01f7b215848c863353e9143a6c342b7e50188468b"
   },
   {
    "path": "docs/pembelajaran/visual/chapter-1-briefing.png",
    "bytes": 253036,
    "sha256": "5797a56c4190cda04bcba2024f71319d961fe7cb0c22644c8f024a257b0d6daa"
+  },
+  {
+   "path": "docs/pembelajaran/visual/chapter-1.png",
+   "bytes": 189767,
+   "sha256": "5a2e6d773774b30ff24996b33a6bb8fdf20be80072bb03d595e67d3a21d1cd86"
+  },
+  {
+   "path": "docs/pembelajaran/visual/chapter-2.png",
+   "bytes": 484545,
+   "sha256": "48135ff5636136ddfa3b6ff182c3dbbb442b1e002abacaa0e3e10a3705f55805"
+  },
+  {
+   "path": "docs/pembelajaran/visual/chapter-3.png",
+   "bytes": 217778,
+   "sha256": "557d0d9844d923e0fd23a07f17dff519231467a12dbc8601f642749375f3dcf7"
+  },
+  {
+   "path": "docs/pembelajaran/visual/chapter-4.png",
+   "bytes": 525382,
+   "sha256": "1bfdfa613c3e1820271ea98e3a3f0cf1f798187ebbc7d11f1b491fe10600aaaf"
   },
   {
    "path": "docs/test-results/editmode-results.xml",

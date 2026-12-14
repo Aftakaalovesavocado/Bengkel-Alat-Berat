@@ -9,13 +9,13 @@ target: siswa SMK sederajat, pemula
 
 # Chapter 4 — Inspection & Oil Service: Kenali oli, periksa hasil
 
+![Peta Inspeksi Oli — Chapter 4](visual/chapter-4.png)
+
 **Tujuan akhir:** siswa dapat membedakan empat sistem oli (**mesin, swing, hidraulik, dan final drive**), memilih titik servis yang sesuai, lalu menyelesaikan simulasi penggantian **oli dan filter oli mesin** sampai pemeriksaan akhir. Brosur Komatsu mencantumkan keempatnya secara terpisah; ini tidak berarti metode pengecekan atau oli yang digunakan sama.[1][2]
 
 **Sambungan dari** [Chapter 3 — First Mission](chapter-3-storyboard.md): siswa sudah bisa membaca kartu kerja, mengenali filter, dan kembali ke pos tanpa meninggalkan pintu terbuka. Mulai lagi dengan PC200-10M0 yang sama, unit diam, mesin mati, dan seluruh akses tertutup. Referensi visual final drive merujuk balik ke [Chapter 1 — Introduction](chapter-1-storyboard.md).[7][8]
 
 **Lingkup rilis pertama:** Pelajaran 5 memperkenalkan keempat sistem; Pelajaran 6 hanya mensimulasikan servis oli dan filter **mesin**. Swing dapat menyusul setelah titik servisnya divalidasi. Hidraulik dan final drive ditampilkan sebagai inspeksi/peta, **bukan** misi penggantian. Tidak ada fisika fluida, operasi alat berat, atau panduan bagi siswa untuk melakukan servis pada unit asli tanpa instruktur.
-
-> Publikasi ini memuat storyboard teks. Urutan adegan dan interaksi dijabarkan pada tabel di bawah.
 
 ## 1. Panel storyboard
 

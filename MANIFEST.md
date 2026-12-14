@@ -1,7 +1,7 @@
 # MANIFEST
 
-- File: **250**
-- Ukuran total: **26.02 MB**
+- File: **254**
+- Ukuran total: **27.37 MB**
 
 ## Yang sengaja TIDAK disertakan
 
@@ -264,11 +264,15 @@
 | `docs/pc200-10m0/tahap3/README.md` | 1,168 |
 | `docs/pc200-10m0/verifikasi.json` | 4,029 |
 | `docs/pembelajaran/chapter-1-demo.md` | 1,622 |
-| `docs/pembelajaran/chapter-1-storyboard.md` | 16,469 |
-| `docs/pembelajaran/chapter-2-storyboard.md` | 16,463 |
-| `docs/pembelajaran/chapter-3-storyboard.md` | 15,007 |
-| `docs/pembelajaran/chapter-4-storyboard.md` | 17,407 |
+| `docs/pembelajaran/chapter-1-storyboard.md` | 16,525 |
+| `docs/pembelajaran/chapter-2-storyboard.md` | 16,521 |
+| `docs/pembelajaran/chapter-3-storyboard.md` | 14,967 |
+| `docs/pembelajaran/chapter-4-storyboard.md` | 17,364 |
 | `docs/pembelajaran/visual/chapter-1-briefing.png` | 253,036 |
+| `docs/pembelajaran/visual/chapter-1.png` | 189,767 |
+| `docs/pembelajaran/visual/chapter-2.png` | 484,545 |
+| `docs/pembelajaran/visual/chapter-3.png` | 217,778 |
+| `docs/pembelajaran/visual/chapter-4.png` | 525,382 |
 | `docs/test-results/editmode-results.xml` | 25,087 |
 | `docs/test-results/playmode-results.xml` | 19,616 |
 | `docs/v12-geometry.png` | 131,585 |

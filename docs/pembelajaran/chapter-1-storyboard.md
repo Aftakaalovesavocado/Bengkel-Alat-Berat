@@ -8,6 +8,8 @@ target: siswa SMK sederajat, pemula
 
 # Chapter 1 — Introduction: Kenali unit dari luar
 
+![Peta Walkaround — Chapter 1](visual/chapter-1.png)
+
 **Tujuan akhir:** setelah satu putaran mengelilingi unit, siswa dapat menentukan depan–belakang dan kiri–kanan dari sudut pandang operator, menunjukkan komponen utama, serta membedakan bagian undercarriage yang letaknya berdekatan.
 
 **Lingkup:** satu unit PC200-10M0 utuh dan diam, mesin mati, panel tertutup. Pemain berjalan mengelilingi unit di lantai bengkel; tidak mengoperasikan mesin, naik ke kabin, masuk ke bawah unit, atau membongkar komponen. Ini batas simulasi di chapter ini, bukan daftar lengkap syarat keselamatan untuk bekerja pada unit asli.
