@@ -1,7 +1,7 @@
 {
  "package": "BengkelAlatBerat",
- "file_count": 248,
- "total_bytes": 27026379,
+ "file_count": 250,
+ "total_bytes": 27281037,
  "files": [
   {
    "path": ".gitattributes",
@@ -1204,6 +1204,11 @@
    "sha256": "effc52450248a1edfffb10ebba73621c9b170ccbdd67be696da5925c3bf39ca9"
   },
   {
+   "path": "docs/pembelajaran/chapter-1-demo.md",
+   "bytes": 1622,
+   "sha256": "89ebdc760b8a9869397ab09781573184760b23e0602252fb34e9b60d64e4b540"
+  },
+  {
    "path": "docs/pembelajaran/chapter-1-storyboard.md",
    "bytes": 16469,
    "sha256": "10ddfbb53036cec2003958438f0b1404b8bca0c2f78490f710afbc8aa124000b"
@@ -1222,6 +1227,11 @@
    "path": "docs/pembelajaran/chapter-4-storyboard.md",
    "bytes": 17407,
    "sha256": "2dcf61e996ea5c7eeb593a6eaadea8854b70d69a4437d97bd970005af76552fb"
+  },
+  {
+   "path": "docs/pembelajaran/visual/chapter-1-briefing.png",
+   "bytes": 253036,
+   "sha256": "5797a56c4190cda04bcba2024f71319d961fe7cb0c22644c8f024a257b0d6daa"
   },
   {
    "path": "docs/test-results/editmode-results.xml",
