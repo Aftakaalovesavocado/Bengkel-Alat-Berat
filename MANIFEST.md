@@ -235,7 +235,7 @@
 | `ProjectSettings/UnityConnectSettings.asset` | 1,063 |
 | `ProjectSettings/VFXManager.asset` | 525 |
 | `ProjectSettings/VersionControlSettings.asset` | 172 |
-| `README.md` | 17,262 |
+| `README.md` | 17,176 |
 | `Tools/core-selftest/CoreSelftest.csproj` | 1,217 |
 | `Tools/core-selftest/Program.cs` | 8,855 |
 | `Tools/geometry-verify/README.md` | 2,874 |

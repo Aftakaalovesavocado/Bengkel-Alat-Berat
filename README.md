@@ -7,15 +7,23 @@ Proyek berjalan di dua jalur yang sengaja dipisah. **Workshop** adalah blockout 
 (fokus mekanik permainan). **Aset PC200-10M0** adalah replika 1:1 untuk inspeksi dan pengenalan titik
 servis. Scene aset tidak mengubah SOP, quest, atau titik interaksi di Workshop.
 
-**Mainkan Chapter 1 versi pertama:** [unduh demo Windows 64-bit](https://github.com/Aftakaalovesavocado/Bengkel-Alat-Berat/releases/tag/chapter-1-v1), ekstrak seluruh ZIP, lalu buka `Chapter1.exe`. Kontrol ada di `Mulai di sini.txt`.
+## Coba demo Windows 64-bit
+
+[Unduh Chapter 1 versi pertama](https://github.com/Aftakaalovesavocado/Bengkel-Alat-Berat/releases/tag/chapter-1-v1) · [Panduan dan kontrol](docs/pembelajaran/chapter-1-demo.md)
+
+Ekstrak ZIP, lalu buka `Chapter1.exe`. Mulai dari attachment, kelilingi unit, dan coba uji mandiri di pos kanan. Demo ini tidak memerlukan Unity.
+
+![Tampilan awal demo Chapter 1](docs/pembelajaran/visual/chapter-1-briefing.png)
+
+**Jelajahi storyboard:** [1 · Keliling unit](docs/pembelajaran/chapter-1-storyboard.md) → [2 · Di balik panel](docs/pembelajaran/chapter-2-storyboard.md) → [3 · Filter bahan bakar](docs/pembelajaran/chapter-3-storyboard.md) → [4 · Inspeksi oli](docs/pembelajaran/chapter-4-storyboard.md).
 
 ## Scene dalam proyek pengembangan
 
 | Scene | Isi | Kontrol |
 |---|---|---|
 | `Chapter1_Walkaround.unity` | Build publik versi pertama: kenali komponen dari luar dan ikuti uji mandiri. Scene sumber tidak disertakan. | `WASD` + mouse, `E` periksa, `F` detail track, `H` petunjuk |
-| `Chapter2_BehindTheCovers.unity` | Chapter 2: buka empat akses, amati dek dan tunjuk sembilan komponen inti. Uji Mandiri 7 soal. [Panduan bermain v1.1](docs/pembelajaran/Chapter%202%20-%20Panduan%20Bermain%20v1.1.md) | `E` buka/tutup atau pilih, `F` detail, `Q` lembar soal, `Esc` kembali, `Tab` menu, `F11` layar penuh |
-| `Chapter3_FirstMission.unity` | Chapter 3: dua kartu kerja (filter BBM utama dan pre-filter), masing-masing dengan tutorial dan Uji Mandiri. [Panduan bermain v1.1](docs/pembelajaran/Chapter%203%20-%20Panduan%20Bermain%20v1.1.md) | `E` pilih benda, klik tindakan, `F` lihat dekat, `Q` kartu kerja, `Tab` menu, `F11` layar penuh |
+| `Chapter2_BehindTheCovers.unity` | Chapter 2: buka empat akses, amati dek dan tunjuk sembilan komponen inti. Uji Mandiri 7 soal. [Storyboard](docs/pembelajaran/chapter-2-storyboard.md) | `E` buka/tutup atau pilih, `F` detail, `Q` lembar soal, `Esc` kembali, `Tab` menu, `F11` layar penuh |
+| `Chapter3_FirstMission.unity` | Chapter 3: dua kartu kerja (filter BBM utama dan pre-filter), masing-masing dengan tutorial dan Uji Mandiri. [Storyboard](docs/pembelajaran/chapter-3-storyboard.md) | `E` pilih benda, klik tindakan, `F` lihat dekat, `Q` kartu kerja, `Tab` menu, `F11` layar penuh |
 | `PC200-10M0_Inspeksi.unity` | Replika 1:1 pose angkut di studio, tiang mistar 1 m di luar unit | seret kiri orbit, seret kanan geser, roda zoom, `1` `2` `3`, `F` |
 | `PC200-10M0_Kompartemen.unity` | Tiga kompartemen servis: kanan (enam komponen), radiator kiri belakang, air filter kiri depan | `4` `5` `6`, `1`/`F` |
 | `PC200-10M0_Tahap3.unity` | Titik servis: dek atas (swing machinery, control valve), bawah mesin (drain oli mesin & swing terpisah), tuas tangki BBM, tutup tangki hidraulik | `7` `8` `9` `0`, `E` `M` `S`, `H` |
@@ -75,9 +83,7 @@ tidak ada bagian yang menembus tanah atau melampaui batas unit:
 
 **Tersedia di GitHub:** Workshop, A1 (Inspeksi dan Kompartemen), serta **A2 bagian pertama — [titik servis Tahap 3](docs/pc200-10m0/tahap3/README.md)**. Scene Tahap 3 memuat dek atas, pelat akses bawah mesin, tuas bahan bakar dan bagian atas tangki hidraulik. Buka scene langsung dari folder `Assets/_Project/Scenes/`.
 
-**Chapter 1:** [Storyboard — Kenali unit dari luar](docs/pembelajaran/chapter-1-storyboard.md). [Demo Windows versi pertama](https://github.com/Aftakaalovesavocado/Bengkel-Alat-Berat/releases/tag/chapter-1-v1) tersedia terpisah dari source project.
-
-**Storyboard lanjutan:** [Chapter 2 — Kenali komponen di balik panel](docs/pembelajaran/chapter-2-storyboard.md) · [Chapter 3 — Servis filter bahan bakar](docs/pembelajaran/chapter-3-storyboard.md) · [Chapter 4 — Inspeksi sistem oli dan servis oli mesin](docs/pembelajaran/chapter-4-storyboard.md). Semua storyboard ini merupakan dokumen rancangan, bukan rilis misi yang bisa dimainkan.
+**Demo Windows:** hanya Chapter 1 versi pertama. Peta dan storyboard bab berikutnya menggambarkan rancangan pembelajaran.
 
 **Belum diterbitkan:** Tahap 4 (kap mesin dan plug oli), unit gabungan Tahap 1–4, serta scene sumber dan build V2 Chapter 1. Arsip uji proyek lengkap bukan daftar aset yang tersedia di repo publik.
 

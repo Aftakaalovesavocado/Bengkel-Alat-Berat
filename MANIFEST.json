@@ -1,7 +1,7 @@
 {
  "package": "BengkelAlatBerat",
  "file_count": 254,
- "total_bytes": 28698540,
+ "total_bytes": 28698454,
  "files": [
   {
    "path": ".gitattributes",
@@ -1065,8 +1065,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 17262,
-   "sha256": "a66ab04ac7f3e2e022eb709e490b4ecb27846b85471039b22e2846db10f8535b"
+   "bytes": 17176,
+   "sha256": "fcdefb22b930feb7b479ad8119b18fe4c30ae331902d64136904fb471ae9b13b"
   },
   {
    "path": "Tools/core-selftest/CoreSelftest.csproj",
