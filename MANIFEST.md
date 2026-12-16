@@ -1,7 +1,7 @@
 # MANIFEST
 
-- File: **254**
-- Ukuran total: **27.37 MB**
+- File: **257**
+- Ukuran total: **27.83 MB**
 
 ## Yang sengaja TIDAK disertakan
 
@@ -235,7 +235,7 @@
 | `ProjectSettings/UnityConnectSettings.asset` | 1,063 |
 | `ProjectSettings/VFXManager.asset` | 525 |
 | `ProjectSettings/VersionControlSettings.asset` | 172 |
-| `README.md` | 17,176 |
+| `README.md` | 17,399 |
 | `Tools/core-selftest/CoreSelftest.csproj` | 1,217 |
 | `Tools/core-selftest/Program.cs` | 8,855 |
 | `Tools/geometry-verify/README.md` | 2,874 |
@@ -263,12 +263,15 @@
 | `docs/pc200-10m0/kompartemen/verifikasi-kompartemen.json` | 1,069 |
 | `docs/pc200-10m0/tahap3/README.md` | 1,168 |
 | `docs/pc200-10m0/verifikasi.json` | 4,029 |
+| `docs/pembelajaran/buku-komponen.md` | 8,352 |
 | `docs/pembelajaran/chapter-1-demo.md` | 1,622 |
 | `docs/pembelajaran/chapter-1-storyboard.md` | 16,525 |
+| `docs/pembelajaran/chapter-1-v2.md` | 4,297 |
 | `docs/pembelajaran/chapter-2-storyboard.md` | 16,521 |
 | `docs/pembelajaran/chapter-3-storyboard.md` | 14,967 |
 | `docs/pembelajaran/chapter-4-storyboard.md` | 17,364 |
 | `docs/pembelajaran/visual/chapter-1-briefing.png` | 253,036 |
+| `docs/pembelajaran/visual/chapter-1-v2.png` | 469,920 |
 | `docs/pembelajaran/visual/chapter-1.png` | 189,767 |
 | `docs/pembelajaran/visual/chapter-2.png` | 484,545 |
 | `docs/pembelajaran/visual/chapter-3.png` | 217,778 |

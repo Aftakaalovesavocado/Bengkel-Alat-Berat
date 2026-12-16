@@ -9,11 +9,11 @@ servis. Scene aset tidak mengubah SOP, quest, atau titik interaksi di Workshop.
 
 ## Coba demo Windows 64-bit
 
-[Unduh Chapter 1 versi pertama](https://github.com/Aftakaalovesavocado/Bengkel-Alat-Berat/releases/tag/chapter-1-v1) · [Panduan dan kontrol](docs/pembelajaran/chapter-1-demo.md)
+[**Unduh Chapter 1 V2**](https://github.com/Aftakaalovesavocado/Bengkel-Alat-Berat/releases/tag/chapter-1-v2) · [Panduan V2](docs/pembelajaran/chapter-1-v2.md) · [Buku 11 komponen](docs/pembelajaran/buku-komponen.md) · [Arsip V1](docs/pembelajaran/chapter-1-demo.md)
 
-Ekstrak ZIP, lalu buka `Chapter1.exe`. Mulai dari attachment, kelilingi unit, dan coba uji mandiri di pos kanan. Demo ini tidak memerlukan Unity.
+Ekstrak ZIP dan jalankan `Chapter1.exe` tanpa Unity. Sebelum berjalan, pilih ukuran teks atau buka buku komponen. Tekan `F11` untuk beralih ke layar penuh. Saat latihan, pilih komponen dengan `E` lalu tekan `B` untuk membaca ciri dan fungsinya. Buku tidak tersedia selama Uji Mandiri.
 
-![Tampilan awal demo Chapter 1](docs/pembelajaran/visual/chapter-1-briefing.png)
+![Pratinjau layar persiapan dan buku komponen Chapter 1 V2](docs/pembelajaran/visual/chapter-1-v2.png)
 
 **Jelajahi storyboard:** [1 · Keliling unit](docs/pembelajaran/chapter-1-storyboard.md) → [2 · Di balik panel](docs/pembelajaran/chapter-2-storyboard.md) → [3 · Filter bahan bakar](docs/pembelajaran/chapter-3-storyboard.md) → [4 · Inspeksi oli](docs/pembelajaran/chapter-4-storyboard.md).
 
@@ -21,7 +21,7 @@ Ekstrak ZIP, lalu buka `Chapter1.exe`. Mulai dari attachment, kelilingi unit, da
 
 | Scene | Isi | Kontrol |
 |---|---|---|
-| `Chapter1_Walkaround.unity` | Build publik versi pertama: kenali komponen dari luar dan ikuti uji mandiri. Scene sumber tidak disertakan. | `WASD` + mouse, `E` periksa, `F` detail track, `H` petunjuk |
+| `Chapter1_Walkaround.unity` | Demo V1 dan V2: kenali komponen dari luar dan ikuti uji mandiri. Scene sumber tidak disertakan. | `WASD` + mouse, `E` periksa, `F` detail track, `H` petunjuk |
 | `Chapter2_BehindTheCovers.unity` | Chapter 2: buka empat akses, amati dek dan tunjuk sembilan komponen inti. Uji Mandiri 7 soal. [Storyboard](docs/pembelajaran/chapter-2-storyboard.md) | `E` buka/tutup atau pilih, `F` detail, `Q` lembar soal, `Esc` kembali, `Tab` menu, `F11` layar penuh |
 | `Chapter3_FirstMission.unity` | Chapter 3: dua kartu kerja (filter BBM utama dan pre-filter), masing-masing dengan tutorial dan Uji Mandiri. [Storyboard](docs/pembelajaran/chapter-3-storyboard.md) | `E` pilih benda, klik tindakan, `F` lihat dekat, `Q` kartu kerja, `Tab` menu, `F11` layar penuh |
 | `PC200-10M0_Inspeksi.unity` | Replika 1:1 pose angkut di studio, tiang mistar 1 m di luar unit | seret kiri orbit, seret kanan geser, roda zoom, `1` `2` `3`, `F` |
@@ -83,9 +83,9 @@ tidak ada bagian yang menembus tanah atau melampaui batas unit:
 
 **Tersedia di GitHub:** Workshop, A1 (Inspeksi dan Kompartemen), serta **A2 bagian pertama — [titik servis Tahap 3](docs/pc200-10m0/tahap3/README.md)**. Scene Tahap 3 memuat dek atas, pelat akses bawah mesin, tuas bahan bakar dan bagian atas tangki hidraulik. Buka scene langsung dari folder `Assets/_Project/Scenes/`.
 
-**Demo Windows:** hanya Chapter 1 versi pertama. Peta dan storyboard bab berikutnya menggambarkan rancangan pembelajaran.
+**Demo Windows:** Chapter 1 V2 dan arsip V1. Peta dan storyboard bab berikutnya menggambarkan rancangan pembelajaran.
 
-**Belum diterbitkan:** Tahap 4 (kap mesin dan plug oli), unit gabungan Tahap 1–4, serta scene sumber dan build V2 Chapter 1. Arsip uji proyek lengkap bukan daftar aset yang tersedia di repo publik.
+**Belum diterbitkan:** Tahap 4 (kap mesin dan plug oli), unit gabungan Tahap 1–4, serta scene sumber Chapter 1. Arsip uji proyek lengkap bukan daftar aset yang tersedia di repo publik.
 
 ## Cara menjalankan pertama kali
 
