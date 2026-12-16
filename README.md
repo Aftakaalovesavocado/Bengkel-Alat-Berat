@@ -9,6 +9,16 @@ servis. Scene aset tidak mengubah SOP, quest, atau titik interaksi di Workshop.
 
 ## Coba demo Windows 64-bit
 
+### Chapter 2 · Di balik panel
+
+[**Unduh Chapter 2 versi pertama**](https://github.com/Aftakaalovesavocado/Bengkel-Alat-Berat/releases/tag/chapter-2-v1) · [Panduan latihan dan Uji Mandiri](docs/pembelajaran/chapter-2-v1.md)
+
+Ekstrak seluruh ZIP, jalankan `Chapter2.exe`, lalu pilih **Mulai di pos kanan**. Tekan `E` pada pintu untuk membukanya, kemudian arahkan bidikan ke komponen dan tekan `E` lagi untuk mencatat temuan. Untuk mengulang tur luar unit, pilih **Kunjungi Chapter 1**. Chapter 3 baru berupa pengantar.
+
+![Latihan mengenali komponen di balik panel](docs/pembelajaran/visual/chapter-2-v1.png)
+
+### Chapter 1 · Kenali unit dari luar
+
 [**Unduh Chapter 1 V2**](https://github.com/Aftakaalovesavocado/Bengkel-Alat-Berat/releases/tag/chapter-1-v2) · [Panduan V2](docs/pembelajaran/chapter-1-v2.md) · [Buku 11 komponen](docs/pembelajaran/buku-komponen.md) · [Arsip V1](docs/pembelajaran/chapter-1-demo.md)
 
 Ekstrak ZIP dan jalankan `Chapter1.exe` tanpa Unity. Sebelum berjalan, pilih ukuran teks atau buka buku komponen. Tekan `F11` untuk beralih ke layar penuh. Saat latihan, pilih komponen dengan `E` lalu tekan `B` untuk membaca ciri dan fungsinya. Buku tidak tersedia selama Uji Mandiri.
@@ -83,9 +93,9 @@ tidak ada bagian yang menembus tanah atau melampaui batas unit:
 
 **Tersedia di GitHub:** Workshop, A1 (Inspeksi dan Kompartemen), serta **A2 bagian pertama — [titik servis Tahap 3](docs/pc200-10m0/tahap3/README.md)**. Scene Tahap 3 memuat dek atas, pelat akses bawah mesin, tuas bahan bakar dan bagian atas tangki hidraulik. Buka scene langsung dari folder `Assets/_Project/Scenes/`.
 
-**Demo Windows:** Chapter 1 V2 dan arsip V1. Peta dan storyboard bab berikutnya menggambarkan rancangan pembelajaran.
+**Demo Windows:** Chapter 2 versi pertama, Chapter 1 V2 dan arsip V1. Peta dan storyboard bab berikutnya menggambarkan rancangan pembelajaran.
 
-**Belum diterbitkan:** Tahap 4 (kap mesin dan plug oli), unit gabungan Tahap 1–4, serta scene sumber Chapter 1. Arsip uji proyek lengkap bukan daftar aset yang tersedia di repo publik.
+**Belum diterbitkan:** Tahap 4 (kap mesin dan plug oli), unit gabungan Tahap 1–4, serta scene sumber Chapter 1 dan 2. Arsip uji proyek lengkap bukan daftar aset yang tersedia di repo publik.
 
 ## Cara menjalankan pertama kali
 
