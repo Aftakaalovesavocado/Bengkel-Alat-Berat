@@ -9,13 +9,19 @@ servis. Scene aset tidak mengubah SOP, quest, atau titik interaksi di Workshop.
 
 ## Coba demo Windows 64-bit
 
+### Chapter 3 · Fuel Workshop v3.0.1
+
+[**Unduh Chapter 3**](https://github.com/Aftakaalovesavocado/Bengkel-Alat-Berat/releases/tag/chapter-3-v3.0.1) · [Kontrol dan perbedaan ketiga misi](docs/pembelajaran/chapter-3-v3.0.1.md)
+
+Ekstrak ZIP dan jalankan `Chapter3-FuelWorkshop.exe`. Pilih **Main Fuel Filter**, **Fuel Pre-Filter** atau **Additional Filter**, lalu mulai latihan. Ketiganya memakai satu bengkel dengan Uji Mandiri terpisah. Demo ini dijalankan terpisah dari Chapter 2.
+
 ### Chapter 2 · Di balik panel
 
 [**Unduh Chapter 2 v1.1**](https://github.com/Aftakaalovesavocado/Bengkel-Alat-Berat/releases/tag/chapter-2-v1.1) · [Panduan v1.1](docs/pembelajaran/chapter-2-v1.1.md) · [Arsip versi pertama](docs/pembelajaran/chapter-2-v1.md)
 
 **Pembaruan v1.1:** jika hasil ujian gagal tersimpan, biarkan game terbuka dan pilih **Coba simpan lagi** setelah masalah penyimpanan teratasi. Untuk pindah versi, tutup game lama dan gunakan folder baru tanpa menyalin progres.
 
-Ekstrak seluruh ZIP, jalankan `Chapter2.exe`, lalu pilih **Mulai di pos kanan**. Tekan `E` pada pintu untuk membukanya, kemudian arahkan bidikan ke komponen dan tekan `E` lagi untuk mencatat temuan. Untuk mengulang tur luar unit, pilih **Kunjungi Chapter 1**. Chapter 3 baru berupa pengantar.
+Ekstrak seluruh ZIP, jalankan `Chapter2.exe`, lalu pilih **Mulai di pos kanan**. Tekan `E` pada pintu untuk membukanya, kemudian arahkan bidikan ke komponen dan tekan `E` lagi untuk mencatat temuan. Untuk mengulang tur luar unit, pilih **Kunjungi Chapter 1**. Di paket Chapter 2, Chapter 3 hanya berupa pengantar.
 
 ![Latihan mengenali komponen di balik panel](docs/pembelajaran/visual/chapter-2-v1.png)
 
@@ -35,7 +41,7 @@ Ekstrak ZIP dan jalankan `Chapter1.exe` tanpa Unity. Sebelum berjalan, pilih uku
 |---|---|---|
 | `Chapter1_Walkaround.unity` | Demo V1 dan V2: kenali komponen dari luar dan ikuti uji mandiri. Scene sumber tidak disertakan. | `WASD` + mouse, `E` periksa, `F` detail track, `H` petunjuk |
 | `Chapter2_BehindTheCovers.unity` | Chapter 2: buka empat akses, amati dek dan tunjuk sembilan komponen inti. Uji Mandiri 7 soal. [Storyboard](docs/pembelajaran/chapter-2-storyboard.md) | `E` buka/tutup atau pilih, `F` detail, `Q` lembar soal, `Esc` kembali, `Tab` menu, `F11` layar penuh |
-| `Chapter3_FirstMission.unity` | Chapter 3: dua kartu kerja (filter BBM utama dan pre-filter), masing-masing dengan tutorial dan Uji Mandiri. [Storyboard](docs/pembelajaran/chapter-3-storyboard.md) | `E` pilih benda, klik tindakan, `F` lihat dekat, `Q` kartu kerja, `Tab` menu, `F11` layar penuh |
+| `Chapter3_FirstMission.unity` | Rancangan awal Chapter 3: dua kartu kerja (filter BBM utama dan pre-filter), masing-masing dengan tutorial dan Uji Mandiri. [Storyboard](docs/pembelajaran/chapter-3-storyboard.md) | `E` pilih benda, klik tindakan, `F` lihat dekat, `Q` kartu kerja, `Tab` menu, `F11` layar penuh |
 | `PC200-10M0_Inspeksi.unity` | Replika 1:1 pose angkut di studio, tiang mistar 1 m di luar unit | seret kiri orbit, seret kanan geser, roda zoom, `1` `2` `3`, `F` |
 | `PC200-10M0_Kompartemen.unity` | Tiga kompartemen servis: kanan (enam komponen), radiator kiri belakang, air filter kiri depan | `4` `5` `6`, `1`/`F` |
 | `PC200-10M0_Tahap3.unity` | Titik servis: dek atas (swing machinery, control valve), bawah mesin (drain oli mesin & swing terpisah), tuas tangki BBM, tutup tangki hidraulik | `7` `8` `9` `0`, `E` `M` `S`, `H` |
@@ -95,9 +101,18 @@ tidak ada bagian yang menembus tanah atau melampaui batas unit:
 
 **Tersedia di GitHub:** Workshop, A1 (Inspeksi dan Kompartemen), serta **A2 bagian pertama — [titik servis Tahap 3](docs/pc200-10m0/tahap3/README.md)**. Scene Tahap 3 memuat dek atas, pelat akses bawah mesin, tuas bahan bakar dan bagian atas tangki hidraulik. Buka scene langsung dari folder `Assets/_Project/Scenes/`.
 
-**Demo Windows:** Chapter 2 v1.1 dan versi pertama, Chapter 1 V2 dan arsip V1. Peta dan storyboard bab berikutnya menggambarkan rancangan pembelajaran.
+**Demo Windows:** Chapter 3 Fuel Workshop v3.0.1, Chapter 2 v1.1 dan versi pertama, Chapter 1 V2 dan arsip V1. Storyboard merekam rancangan awal, bukan daftar fitur setiap rilis.
 
-**Belum diterbitkan:** Tahap 4 (kap mesin dan plug oli), unit gabungan Tahap 1–4, serta scene sumber Chapter 1 dan 2. Arsip uji proyek lengkap bukan daftar aset yang tersedia di repo publik.
+**Perkembangan versi terpadu v1.2.0 (belum tersedia untuk diunduh di sini):**
+
+| Bagian | Materi menurut panduan pengajar |
+|---|---|
+| Chapter 4 · Bab 1 | Filter oli mesin, akses dek dan kolong, keputusan serah terima atau laporan. |
+| Chapter 4 · Bab 2 | Servis dek dengan lembar terpisah untuk Hydraulic Tank Breather dan oli swing. |
+| Chapter 4 · Bab 3 | Pemeriksaan kedua sisi Final Drive dan pekerjaan Outer Air Filter berbasis kondisi. |
+| Chapter 5 · Bengkel Bebas | Eksplorasi tanpa prasyarat, skor atau pembukaan ujian. Sesi direset saat keluar. |
+
+**Belum diterbitkan:** Tahap 4 (kap mesin dan plug oli), unit gabungan Tahap 1–4, serta scene sumber Chapter 1–5. Arsip uji proyek lengkap bukan daftar aset yang tersedia di repo publik.
 
 ## Cara menjalankan pertama kali
 
