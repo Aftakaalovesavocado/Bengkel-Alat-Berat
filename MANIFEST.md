@@ -1,7 +1,7 @@
 # MANIFEST
 
-- File: **259**
-- Ukuran total: **29.00 MB**
+- File: **260**
+- Ukuran total: **29.01 MB**
 
 ## Yang sengaja TIDAK disertakan
 
@@ -235,7 +235,7 @@
 | `ProjectSettings/UnityConnectSettings.asset` | 1,063 |
 | `ProjectSettings/VFXManager.asset` | 525 |
 | `ProjectSettings/VersionControlSettings.asset` | 172 |
-| `README.md` | 18,080 |
+| `README.md` | 18,354 |
 | `Tools/core-selftest/CoreSelftest.csproj` | 1,217 |
 | `Tools/core-selftest/Program.cs` | 8,855 |
 | `Tools/geometry-verify/README.md` | 2,874 |
@@ -268,6 +268,7 @@
 | `docs/pembelajaran/chapter-1-storyboard.md` | 16,525 |
 | `docs/pembelajaran/chapter-1-v2.md` | 4,297 |
 | `docs/pembelajaran/chapter-2-storyboard.md` | 16,521 |
+| `docs/pembelajaran/chapter-2-v1.1.md` | 5,306 |
 | `docs/pembelajaran/chapter-2-v1.md` | 4,788 |
 | `docs/pembelajaran/chapter-3-storyboard.md` | 14,967 |
 | `docs/pembelajaran/chapter-4-storyboard.md` | 17,364 |

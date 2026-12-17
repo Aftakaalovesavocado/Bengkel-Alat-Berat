@@ -11,7 +11,9 @@ servis. Scene aset tidak mengubah SOP, quest, atau titik interaksi di Workshop.
 
 ### Chapter 2 · Di balik panel
 
-[**Unduh Chapter 2 versi pertama**](https://github.com/Aftakaalovesavocado/Bengkel-Alat-Berat/releases/tag/chapter-2-v1) · [Panduan latihan dan Uji Mandiri](docs/pembelajaran/chapter-2-v1.md)
+[**Unduh Chapter 2 v1.1**](https://github.com/Aftakaalovesavocado/Bengkel-Alat-Berat/releases/tag/chapter-2-v1.1) · [Panduan v1.1](docs/pembelajaran/chapter-2-v1.1.md) · [Arsip versi pertama](docs/pembelajaran/chapter-2-v1.md)
+
+**Pembaruan v1.1:** jika hasil ujian gagal tersimpan, biarkan game terbuka dan pilih **Coba simpan lagi** setelah masalah penyimpanan teratasi. Untuk pindah versi, tutup game lama dan gunakan folder baru tanpa menyalin progres.
 
 Ekstrak seluruh ZIP, jalankan `Chapter2.exe`, lalu pilih **Mulai di pos kanan**. Tekan `E` pada pintu untuk membukanya, kemudian arahkan bidikan ke komponen dan tekan `E` lagi untuk mencatat temuan. Untuk mengulang tur luar unit, pilih **Kunjungi Chapter 1**. Chapter 3 baru berupa pengantar.
 
@@ -93,7 +95,7 @@ tidak ada bagian yang menembus tanah atau melampaui batas unit:
 
 **Tersedia di GitHub:** Workshop, A1 (Inspeksi dan Kompartemen), serta **A2 bagian pertama — [titik servis Tahap 3](docs/pc200-10m0/tahap3/README.md)**. Scene Tahap 3 memuat dek atas, pelat akses bawah mesin, tuas bahan bakar dan bagian atas tangki hidraulik. Buka scene langsung dari folder `Assets/_Project/Scenes/`.
 
-**Demo Windows:** Chapter 2 versi pertama, Chapter 1 V2 dan arsip V1. Peta dan storyboard bab berikutnya menggambarkan rancangan pembelajaran.
+**Demo Windows:** Chapter 2 v1.1 dan versi pertama, Chapter 1 V2 dan arsip V1. Peta dan storyboard bab berikutnya menggambarkan rancangan pembelajaran.
 
 **Belum diterbitkan:** Tahap 4 (kap mesin dan plug oli), unit gabungan Tahap 1–4, serta scene sumber Chapter 1 dan 2. Arsip uji proyek lengkap bukan daftar aset yang tersedia di repo publik.
 
