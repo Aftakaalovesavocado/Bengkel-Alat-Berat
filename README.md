@@ -9,6 +9,18 @@ servis. Scene aset tidak mengubah SOP, quest, atau titik interaksi di Workshop.
 
 ## Coba demo Windows 64-bit
 
+### Chapter 4 · Latihan servis
+
+Unduh bab yang ingin dimainkan. Ekstrak setiap ZIP ke folder terpisah, lalu jalankan aplikasi di dalamnya.
+
+| Demo Windows x64 | Versi | Aplikasi |
+|---|---|---|
+| [Bab 1 · Filter oli mesin](https://github.com/Aftakaalovesavocado/Bengkel-Alat-Berat/releases/tag/chapter-4-bab-1-v1.1) | v1.1 | `Chapter4-OilFilter.exe` |
+| [Bab 2 · Servis dek](https://github.com/Aftakaalovesavocado/Bengkel-Alat-Berat/releases/tag/chapter-4-bab-2-v1.0.1) | v1.0.1 | `Chapter4-Bab2.exe` |
+| [Bab 3 · Final Drive dan Outer Air Filter](https://github.com/Aftakaalovesavocado/Bengkel-Alat-Berat/releases/tag/chapter-4-bab-3-v1.0.1) | v1.0.1 | `Chapter4-Bab3.exe` |
+
+[Panduan memulai tiap bab dan checksum](docs/pembelajaran/chapter-4-demo.md) · [Storyboard awal](docs/pembelajaran/chapter-4-storyboard.md)
+
 ### Chapter 3 · Fuel Workshop v3.0.1
 
 [**Unduh Chapter 3**](https://github.com/Aftakaalovesavocado/Bengkel-Alat-Berat/releases/tag/chapter-3-v3.0.1) · [Kontrol dan perbedaan ketiga misi](docs/pembelajaran/chapter-3-v3.0.1.md)
@@ -101,7 +113,7 @@ tidak ada bagian yang menembus tanah atau melampaui batas unit:
 
 **Tersedia di GitHub:** Workshop, A1 (Inspeksi dan Kompartemen), serta **A2 bagian pertama — [titik servis Tahap 3](docs/pc200-10m0/tahap3/README.md)**. Scene Tahap 3 memuat dek atas, pelat akses bawah mesin, tuas bahan bakar dan bagian atas tangki hidraulik. Buka scene langsung dari folder `Assets/_Project/Scenes/`.
 
-**Demo Windows:** Chapter 3 Fuel Workshop v3.0.1, Chapter 2 v1.1 dan versi pertama, Chapter 1 V2 dan arsip V1. Storyboard merekam rancangan awal, bukan daftar fitur setiap rilis.
+**Demo Windows:** Chapter 4 Bab 1–3 sebagai paket terpisah, Chapter 3 Fuel Workshop v3.0.1, Chapter 2 v1.1 dan versi pertama, Chapter 1 V2 dan arsip V1. Storyboard merekam rancangan awal, bukan daftar fitur setiap rilis.
 
 **Perkembangan versi terpadu v1.2.0 (belum tersedia untuk diunduh di sini):**
 
